@@ -24,6 +24,11 @@ def load_outputs(paths, idx):
     return tr
 
 def main(src, dst, pack_path, lines_json, index_json, names_tsv, outs):
+    ending_sectors = {}
+    if lang.EN and _os.environ.get('PLAIN_DISC') == '1':
+        sys.path.insert(0, _os.path.join(lang.HERE, 'endings'))
+        import rev1
+        ending_sectors = rev1.from_clean_bin(src)
     shutil.copyfile(src, dst)
     img = build.Image(dst)
     build.patch_exe(img)
@@ -74,6 +79,9 @@ def main(src, dst, pack_path, lines_json, index_json, names_tsv, outs):
         stats['plain'], stats['plain_skip'] = plainapply.patch_pack(img, pack, os.environ['PLAIN_DISC'])
         import profile
         stats['profile'] = profile.patch_pack(img, pack)
+    # The ending modules include their own names. Apply them after plain strings.
+    for lba, payload in ending_sectors.items():
+        img.write(lba, 0, payload)
     img.close()
     print(dict(stats))
 

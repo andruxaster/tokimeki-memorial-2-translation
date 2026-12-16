@@ -13,6 +13,21 @@ PPF patches:
 
 No game data is distributed: you need your own dumps of the five discs.
 
+## English Disc 1 ending fix (Rev 1)
+
+[Download the updated Disc 1 PPF](patches/en/TM2_EN_disc1.ppf) for [issue #1](https://github.com/andruxaster/tokimeki-memorial-2-translation/issues/1).
+The previous patch missed the confession dialogue and epilogue in 13 separate modules.
+This test build covers 500 dialogue entries and 252 distinct narration fragments.
+Japanese voice acting is unchanged.
+
+Apply the full patch once to a copy of the clean Japanese Disc 1 Rev 1 BIN listed below.
+It can also update a copy with only [the original English patch](https://github.com/andruxaster/tokimeki-memorial-2-translation/blob/76c7d96fcfb5fbfc67e52a556a6dc8a1a8116585/patches/en/TM2_EN_disc1.ppf)
+applied. Do not apply it to a Russian image. Keep the existing English discs 2–5.
+The updated PPF has SHA-256 `4ffc2cb2a49f850c67c9917c9641ef779bb543b7e4623513aa10c7fbd6cb16fc`.
+
+The [ending tests](tools/tm2/endings/README.md) passed. In-game verification is still pending.
+If text remains in Japanese, please include the character, a screenshot and the original BIN checksum in issue #1.
+
 ## Applying the patches
 1. Dump your discs as BIN/CUE (MODE2/2352, one track). The patches were made against these images:
 
@@ -48,8 +63,8 @@ original byte length and no pointers have to be moved.
   name: the voice is assembled from Japanese syllables. A few EVS screen graphics ("ノコリNモジ",
   the N@/OK buttons) are still Japanese.
 - English build: tested in an emulator through the title, file select, name entry and the
-  childhood chapter on disc 1 and booting discs 2–3. Later scenes were checked only by the length
-  and token checker, not on screen.
+  childhood chapter on disc 1 and booting discs 2–3. Later scenes have not been verified on screen.
+  The ending modules also passed pointer checks and MIPS narration tests.
 
 ## Repository layout
 ```
@@ -95,5 +110,9 @@ Requirements: Python 3.10+, `pip install keystone-engine pillow numpy`.
   (`tr_en/check_ui.py`).
 
 ## Credits
+
+The English endings use adapted tools and translations from
+[jonny-anime](https://github.com/jonny-anime/tokimeki-memorial-2-english-patch/tree/d122155842267de0527002778d6d523135631d2a)
+under the [Unlicense](tools/tm2/endings/UNLICENSE.txt).
 Translation and tools: andruxaster, with Claude (Anthropic). Tokimeki Memorial 2 © 1999 Konami.
 This is a non-commercial fan project; it contains no game data.

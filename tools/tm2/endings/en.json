@@ -1,0 +1,3928 @@
+{
+ "modules": [
+  {
+   "key": "G_ENDING01-d11e6906",
+   "lba": 108959,
+   "entries": [
+    [
+     1480,
+     "de14b8bb8dcd60d0bb647899dc663f44769824e18ac6fc380d88be4c93d84c4d",
+     "Forever{t0023}…{t0057}"
+    ],
+    [
+     1504,
+     "eb1100aaab12a993eba5ae9ace78e2e7913b1a574944ce0032e3ad9488b160c4",
+     "Yeah, forever…"
+    ],
+    [
+     1528,
+     "1ac9564b6ab3c3cebf01ed37c968c18cdb7021bf139054dd93967b4e166dbc14",
+     "Be fine adults together{t0048}… {t0094}No, {t0116}wait.{t0126}\n{t0160}As long as we {t0202}enjoy being together,{t0240}\n…{t0285}that's all we need.{t0319}"
+    ],
+    [
+     1672,
+     "9dbd06d314e8e65f803253c7d837efb06e7661f3188c4d72c7045bbf4d3ea791",
+     "From here on?"
+    ],
+    [
+     1688,
+     "85964e7dbb2ec634ba01b2a6dcbdc44dc4080c5cdaa3a36717be92407aa2c7ac",
+     "Hehe, {t0031}kidding, {t0047}kidding.{t0060}{t0091}\nBesides, {t0117}I'm still plenty young.{t0168}{t0203}\nNow, {t0233}from here on{t0257}…{t0280}"
+    ],
+    [
+     1816,
+     "08b66f6ad750c9387949a763bf7734c81e617d406f98753b2f04dcc4dcc1de3a",
+     "I-I'm kidding, Kasumi."
+    ],
+    [
+     1844,
+     "b303851445a6f22ee5e5a887b857c379ab78ede586744d84318a339b74bc72f1",
+     "Oh, {t0020}planning to cheat already?{t0059}"
+    ],
+    [
+     1884,
+     "a059fbfc4e16cea1bbc8ee6325ef65e74aad3b1e02acb0ff35651b52759bc849",
+     "Oh, {t0010}{t0025}good point!{t0050}{t0065}\nWhat should I do?"
+    ],
+    [
+     1952,
+     "517a491098b1aa48a46be8d8271d83f8d99a36b89cc2f5a8a7e3c024aac54c86",
+     "Still, {t0030}won't you regret this?{t0070}{t0114}\nYounger, {t0150}cuter girls might{t0200}\nkeep showing up, you know?{t0230}"
+    ],
+    [
+     2076,
+     "2d0295c37ca1ea4c6327badce54f971edd23ed085f679f905593ecd3336d6004",
+     "Aw, why say that now?"
+    ],
+    [
+     2100,
+     "38fd55908e9a343b5f376bc14bc8378c158b17c4342ca2d71e6ac625d09dc3e4",
+     "Hehe, {t0032}true.{t0047}{t0079}\nBut {t0100}until we leave here, {t0140}I'm a teacher{t0185}\nand you're a student.{t0214}"
+    ],
+    [
+     2208,
+     "d64769f58412c02699abe349fce130d8b6add511090645a114ac7d02a0f3fd92",
+     "Talking like a teacher again."
+    ],
+    [
+     2244,
+     "8bc8a5850ceee2be3275d75299068f4aa4699f90ca20e0fbbfacb3489a1705dc",
+     "{w0}No, {t0044}it's no miracle.{t0082}{t0128}\nI'm sure there's a reason.{t0160}{w1}{t0207}\nStill, {t0238}believing gives us strength.{t0279}"
+    ],
+    [
+     2364,
+     "956fa17973b7155718b412ec208d36304457838c200852e8a5c924951a154162",
+     "Oh, {t0006}the bell{t0030}…{t0055}\nIt's broken, it shouldn't ring…{t0120}\n…{t0145}It's a miracle."
+    ],
+    [
+     2456,
+     "c649dcbf391c43233b8152dbde9ef3a7865d41d53f23ee923cc22b95137f9885",
+     "M-{t0008}Me{t0056}…{t0070}"
+    ],
+    [
+     2488,
+     "49e8ec13183d9f0839752fe82afc0a1ed4756ff750696856b03e33d44ed1f042",
+     "…{t0030}I thought I had no chance.\nBecause you're, well, you're{w0}…"
+    ],
+    [
+     2560,
+     "06782ee381e5416059b036b352a154b1c0892bbf98471fc41ba0ba6b3010fe17",
+     "Huh{t0007}…{t0041}"
+    ],
+    [
+     2580,
+     "ae087492bb602e34fc4bc7518b72e198073cc4e8486f168673cb998b4dc648a9",
+     "Wait, Kasumi!{t0030}{t0045}\nI love you too, Kasumi!"
+    ],
+    [
+     2648,
+     "eb283ae7015b7da6a9f185cc4c16ff037b5da1081511ea9ba227e0977a5386d2",
+     "I knew {t0016}{t0043}it was no good.{t0057}\n…{t0090}I'm sorry.{t0109}{w0}{t0161}\nWell, {t0197}I'll {t0219}be going{t0233}…{t0258}"
+    ],
+    [
+     2768,
+     "cf66b1af79803cf8cc2b452b1c28f61a9c3f1d62cdd56d0d3010851f72c89bf3",
+     "Kasumi…"
+    ],
+    [
+     2788,
+     "3ef182feb265b5115e3f2491fc63e7016e4be66f3bbf87b88ea0d0db278eae03",
+     "It's fine.{t0015}{t0051} I mean it.{t0072}{t0122}\nWhatever comes of this,{t0193}\nit's {t0235}a choice I made myself.{t0284}"
+    ],
+    [
+     2912,
+     "e9e3b6f0d438714a7278de7094f757e822db6c1cae163d283820e496405d9209",
+     "Kasumi{t0020}…{t0050}{t0070}\nDo you mean that?\nWon't this put you in a bad spot?"
+    ],
+    [
+     3000,
+     "8a42b81b08f5e5591aac086b6a364270420f4230a7f3bbc6423ae60257da74bb",
+     "So {t0031}I'll say it{t0043}…{t0135}{w0}\nI {t0177}love you.{t0218}{t0295}\nNot as a kid brother I grew up with,{t0379}{t0427}\nbut as a man I need in my life.{t0500}"
+    ],
+    [
+     3164,
+     "01dfbf0b9b426403d7e3c47d2de07ddc85c0a0a0b965e56d5cc1b02ef261ac69",
+     "Yeah."
+    ],
+    [
+     3176,
+     "611ca5bc8a3cd4445c2ae2edbdcccc32f84a7e2b3ee77968232bf3b0e2a9f974",
+     "Besides, {t0029}like I just said,{t0092}\nI've changed.{t0104}{t0160} I'll live for myself,{t0195}{t0212}\nby my own choices.{t0270}"
+    ],
+    [
+     3312,
+     "e504e62ff427d5a42d642dc530a8cb62036fdb38068d1d40963153eb178feb6d",
+     "And?"
+    ],
+    [
+     3324,
+     "4bc0dbe9504a9612cccaf29b4e2deefaa9593695322e772341aa66fcf226f318",
+     "{w0}Yeah, {t0030}thank you.{t0046}{t0116}\nHow you react to what I say{t0186}{t0223}\nis up to you, {t0254}{w1}{t0292}and{t0302}…{t0335}"
+    ],
+    [
+     3464,
+     "73e2ca6b056f8eab08ba317650bd9cdc01c5a0ee2712329f87f99528d18468dc",
+     "…{t0030}I don't mind. Tell me, Kasumi."
+    ],
+    [
+     3508,
+     "623185e503b8a0cddf0807ee9e8bf02f7e5dacfae708e957e7470477c681bf7b",
+     "…You'll meet many people from now on,{t0083}{t0110}\nhave all kinds of experiences,{t0139}{t0166}\nand live your own life.{t0206}{t0258}\nSo {t0263}what I'm about to say{t0331}{t0346}\nmight end up robbing you{t0415}\nof your possibilities.{t0462}"
+    ],
+    [
+     3752,
+     "a1cc553a9cb4fe6e89d7047bc39c032010cc578b7774f7288dca859b98d8b8de",
+     "Huh?{t0010}"
+    ],
+    [
+     3768,
+     "e1dfaa8d7601529008d1a600e93c6664cd1d161d2f4c3777d7c6b5a93cec84cb",
+     "{w0}Hehe… {t0017}Now, {t0041}for the main point.{t0100}\n…{t0151}Though {t0171}this might be{t0221}\na bother to you.{t0252}"
+    ],
+    [
+     3888,
+     "a69fdea8509cc3bdb46484cc4b81b74313c41d5c726aea08917852ac86e96a6f",
+     "I don't really get it,\nbut you're welcome."
+    ],
+    [
+     3932,
+     "18deec94d44423f07912c30b08c5a3c1ce3458eb98aa247534a81f1c1647bc61",
+     "No.{t0043} Watching you,{t0102}\nspending time with you, I changed.{t0157}\n{w0}…{t0234}Thank you.{t0250}{t0292} Let me thank you first.{t0345}"
+    ],
+    [
+     4080,
+     "71484e1b613d9cca535b9f36add0548d52fbfca4d9fda54222a799a2b3b8cd63",
+     "Come on, I didn't do anything…"
+    ],
+    [
+     4108,
+     "8600bff818e25e060ccb9044297dbe9c123d5a44930eb066f6d6e6385b237efa",
+     "Still, {t0037}I've learned to forgive myself.{t0089}{t0151}\nInstead of dwelling on the past,{t0205}\nI should do what I truly want now.{t0283}{t0321}\nI can finally feel that's what leads{t0417}\nto my true life.{t0474}\n{w0}…{t0538}And it's all thanks to you.{t0600}"
+    ],
+    [
+     4364,
+     "fc3efbda96f6dcb217c1dd379f2c9345df0fabb5b567ed65dbac5aa546eeecc3",
+     "S-{t0024}Sorry.{t0052}{t0086}\nThat's not {t0126}what I wanted to say.{w0}{t0157}{t0226}\nIn the year and a half since we met,{t0297}{t0336}\nI've {t0364}changed a lot.{t0400}{t0460}\nEven now, {t0497}I'm still full of doubts,{t0541}{t0583}\nand my path in life isn't set,{t0665}{w1}{t0708}\nbut{t0729}…{t0760}"
+    ],
+    [
+     4648,
+     "46e231d1380a9f64dd5ae7a67f08e328d8b48fdaa1766366df8a6333636e8e4f",
+     "Thanks.{t0027} Still, it's true.{t0085}\nThere's{t0127}…{t0183}\nno point worrying about that now.{t0230}"
+    ],
+    [
+     4760,
+     "e0520bec6272ae869e841b3a121b92dda1ba896c59b6e66930d579e74c175d57",
+     "That's not true…"
+    ],
+    [
+     4788,
+     "e5f9037acd23ed68ba1489d3e07a9baedcd27b508f86f1cf2df390899ba444b9",
+     "Yeah, I know.{t0042}{t0081}\nSame for me.{t0109}{t0148} Though my options{t0220}\nand chances are much narrower.{t0300}"
+    ],
+    [
+     4920,
+     "979a99deaf4cb2d7fb3252b195e877ac2cd0751cc5cc3c03489aeebc49736cfd",
+     "That goes for you too, Kasumi…"
+    ],
+    [
+     4952,
+     "09bc7f27ca4b3a4e465c6b4ffaf0442e4f4f1e4bb5b3e759f3c3f3b51156a00f",
+     "Because {t0036}even if you're lost or troubled,{t0109}\nwith each choice and decision you make,{t0202}\nyour life can still{t0264}\ngo in any direction.{t0312}"
+    ],
+    [
+     5104,
+     "8661c034449ee9b362b698a8029d289a941f630c238fb55b25a4377550275e8c",
+     "Huh?{t0010}{t0020}\nWhat do you mean?"
+    ],
+    [
+     5148,
+     "dc26178efddccae86477476edbeba90d77e5520132c8dcd7c2ae41ea1bfb27a8",
+     "Yeah.{t0034} Being unsure like that,{t0105}\nnot having it sink in yet…{t0163}\nI just thought {t0216}I envy that.{t0247}"
+    ],
+    [
+     5260,
+     "17ca73ef310eae960443c547be1b8cc2e4f33b50d8d83249ba83526232a30e4f",
+     "I don't mind.\n…Anyway?"
+    ],
+    [
+     5300,
+     "d8bab88369f2571633ef517485834107e8c3bbf1fa1fa4dd721339e3204dc63d",
+     "Oh{w0}, {t0010}sorry.{t0062}\nThat came out sounding{t0133}\nvague and preachy.{t0181}"
+    ],
+    [
+     5396,
+     "9dd1a4c6631b7b017f823fd2d0ea99ffba7574740237b13d2e97e8bc94afa58d",
+     "Um{t0010}…{t0030}\nWhat are you getting at, Kasumi?"
+    ],
+    [
+     5448,
+     "b188e639cddb406768fa4b75127020fa34e980dff2c92bb1fc734f4d2bc1a080",
+     "You wouldn't {t0016}know that yet either.{t0066}"
+    ],
+    [
+     5492,
+     "b9dc9bac9cb09b02027725b553d2d29990f934c2d1b364bd99a8576a13fc99eb",
+     "W-Well…"
+    ],
+    [
+     5512,
+     "ec8566720e9afdea21f958a5e484e947c9ef4a4c12cd36a1839bca4f2c12e978",
+     "Right, {t0020}that's the honest answer.{t0088}\nThen {t0141}any doubts about your path?{t0234}"
+    ],
+    [
+     5604,
+     "005767c0c78358b715a50f9c5885be3fe8c7a69fe7fab2440b12cb23259e047e",
+     "Y-Yeah, I guess…\nIt hasn't really sunk in yet, though."
+    ],
+    [
+     5660,
+     "f76ab4be1348cf267902a719367fa5bfdf2e76f295107b589d25eb3d7e150269",
+     "So?{t0018}{t0042}\nAny regrets about your three years here?{t0116}"
+    ],
+    [
+     5716,
+     "8c64cddcf2c96d1d8a060d21a2d8c18bc9c995dc8c94d9a4d79573844f8dd883",
+     "Th-Thanks."
+    ],
+    [
+     5736,
+     "bdceedc5b03dcef10aa60933669a61dee55d417f3f3bb766b2389b20171eed75",
+     "Okay, {t0017}one thing at a time.{t0095}\n…{t0145}First, happy graduation.{t0209}"
+    ],
+    [
+     5816,
+     "96faa47dad2ac642cc2faff61b06709fa16101b66e274b21e7703c63850b4113",
+     "It's fine.\nSo what did you want to talk about?"
+    ],
+    [
+     5848,
+     "b372be3ffb71ad47b61373040e8ea57d599792a1ed06b456e1e17800d5ed96f6",
+     "Sorry {t0012}for calling you out here.{t0053}{t0089}\nYou were with the others, right?{t0124}"
+    ],
+    [
+     5932,
+     "2d11bf315e6b665de03d1670fa4cc51df9fa51b0977c2e363a709c30d2411bd5",
+     "Hey, Kasumi!"
+    ],
+    [
+     5956,
+     "2460553383991139e196b20283c1ce323366fbb9447f47d1afbf00247a90df64",
+     "Oh, Kasumi's already here.)"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING02-fb5e3d89",
+   "lba": 108989,
+   "entries": [
+    [
+     1560,
+     "4b98f2e63da187e40d805b2d3ee864223126c109d3adbb642200abeae957834f",
+     "We'll be together{t0011}{t0048}{w0} forever and ever!{t0070}"
+    ],
+    [
+     1608,
+     "5854223cbea984853317bd2e3efcdd485cc19a9ac3622b7c0df12cf9d423725a",
+     "?{t0010}{t0030}"
+    ],
+    [
+     1624,
+     "33e247b3237499b0f0a00bf6c4d73549923281b4f2f60bf0f1b4f92ece72c04a",
+     "Ehehe,{t0047} still,{t0083} I'm so happy!{t0105}\n…{t0120}\n{w0}{s0}{r}{g0}{r}.{t0010}"
+    ],
+    [
+     1704,
+     "703d98f067e2c1d1e042c8c7ed399f9b74cecd0c876c052211a39d2d632bfba1",
+     "Just as I thought,\nit's a bit small."
+    ],
+    [
+     1740,
+     "0f17705b5e40bcb5c26dd52dc26a395ef241a3735accf989aa17029995d56a6b",
+     "Oh, yeah…{t0020}"
+    ],
+    [
+     1764,
+     "23a763ed8bd91063692cafe1293a77a1b157c2a96df8f7ce2c4f86e92a8c4880",
+     "Here, give me your left hand."
+    ],
+    [
+     1788,
+     "b0577ee7bd3ddd4bc4db4bcafc603832aaed71e107fa6c872decb7f1477f4f3a",
+     "Oh,{t0024} okay.{t0050}"
+    ],
+    [
+     1812,
+     "d7caad518c18caef453f0bccaa422680dcabfa0a328839640a32fc749036fbb1",
+     "Hey, Hikari.{t0020}\nDo you have that ring with you?{t0050}\nThe one I gave you way back.{t0110}"
+    ],
+    [
+     1884,
+     "192fb47f818e2980e25b5b6e906180b69c885a9d016536984fb02f2e6775b04d",
+     "Yeah…{t0027}"
+    ],
+    [
+     1904,
+     "38836f17100042140b01919e60d9a1938242935c0f7bb34990be0f7be8dcd95b",
+     "I'll always{t0020}…{t0040} be by your side, Hikari."
+    ],
+    [
+     1948,
+     "7071384d35f458ed0a1dce8ff282dc3660684ed39d7bef534d7acea3fd4ae59d",
+     "The Legend of the Bell…{t0090}"
+    ],
+    [
+     1972,
+     "68fe7e6ec6574e82f2a5daff8a93fc2d315e8ce7e259b7224dfb051941bf48de",
+     "Oh,{t0030}{t0060} the Legendary Bell…{t0120}{t0150}\nIt's not supposed to ring…"
+    ],
+    [
+     2044,
+     "c8119c2b2930d0343d10f0f697a72845baf75b7784af2b9ecee6115e7b91cb81",
+     "Okay…{t0038} Okay{t0056}…{t0116}\nDon't{t0147} go anywhere anymore{t0174}…{t0226}\nStay by my side{t0260}… {t0301}Please{t0309}…{t0330}"
+    ],
+    [
+     2184,
+     "17c6d6da7c048ce2aecfe90f67ef2a270115ea954ed428d21633df2cf692d14d",
+     "I don't want to leave you either.\nNever… ever again…"
+    ],
+    [
+     2236,
+     "a9aa1dc4dfc5100a08593c58921b55d82fe2191b619ec61469e6368ef081f1dc",
+     "Ah…{t0028}"
+    ],
+    [
+     2256,
+     "aa836d6b59681e47a28ac95ae662630a28c5f7ba010c1f9fe9635cc85e8a4b10",
+     "Hikari…{t0040}\nI…{t0120} I love you too, Hikari."
+    ],
+    [
+     2312,
+     "cdcae9a6f14fef27f4ca2f5cfeca6687ca5a3779c6993e740e0051388f7d0ea9",
+     "I always remember back then,{t0026}{t0070}\nwhen you went away{t0118}{t0139}\nsomewhere{t0160}…{t0220}\nIt hurt so much,{t0273} and felt so sad.{t0286}{t0364}\n{w0}Just thinking of you leaving{t0423}{t0460}\nmakes the tears…{t0465} fall{t0490}…{t0550}\n{w1}I hate this,{t0611} feeling{t0665} like this{t0681}…{t0764}\nBecause{t0775} I…{w2}{t0804} I love you!{t0847}"
+    ],
+    [
+     2656,
+     "70937ccd9b540583639bbe1932f3b9a57f51fb7865f12f7040fec54a27ecaa9c",
+     "Hikari…{t0040}"
+    ],
+    [
+     2676,
+     "978b85717d79bc9e3804f8408095b5f9259691800ac1c10f68458da20d1a7bba",
+     "Back then{t0011}…{t0059}\nwhen you moved away{t0098}…{t0130}\nI cried so much.{t0171}{t0244}\nEvery single day… I just cried.{t0330}{t0375}\nBut I couldn't just keep crying.{t0479}{t0524}\nWhen we met again someday,{t0558}{t0585}\nyou'd hate a crybaby,{t0625}{t0652}\nso I did my best{t0680}…{t0758}\nSo{t0768}…{t0824}\nat the entrance ceremony,{t0849}{t0872}\nwhen I saw you again,{t0895}{t0945}\nI swore I wouldn't cry.{t0966}{t1022}\nNever in front of you.{t1091}{t1163}\n{w0}But as{t1196} today{t1208}…{t1265}\nas graduation neared,{t1335} I{t1342}…{t1362}"
+    ],
+    [
+     3196,
+     "49bccdf1246158d61eccf16762d39e5ed388461bbc8bec53a2b45d33eace20f1",
+     "No!{t0023}{w0}{t0072}\nEven on the same path,{t0104}{t0140}\nonce we graduate, we'll drift apart.{t0210}\n…{t0271}I just feel it.{t0301}{t0371}\nLike when you moved back then{t0462}…{t0480}"
+    ],
+    [
+     3384,
+     "d490fe206ce36c5667ddf15d1ce9e46f19e264d114865f44cc117e06b92d1c07",
+     "I'm not going anywhere.\nWe're going to the same place next…"
+    ],
+    [
+     3452,
+     "41623f59f4891cbb74eab1a8c2de384a486c0a7eb2bf0f2cf6b4a141e72fd030",
+     "I don't{t0020}… {t0071}want us{t0081}\n…{t0139}to be apart anymore.{t0173}"
+    ],
+    [
+     3524,
+     "cf06847756860cb50ba583f671b83f36b405eed11f34376189d7da03ca1742b0",
+     "Huh!?{t0030}{t0050}\nWhat's wrong, all of a sudden…?"
+    ],
+    [
+     3576,
+     "46df7298dc3a16b62a8e8b189f2b51fe2d1ff781f74328d7c59ddb5781948f41",
+     "…No,{t0013}\n…{t0068}don't go.{t0087}"
+    ],
+    [
+     3628,
+     "6423d5069824f90976ad63a082d8ebdc7a153489329a9696a0d60dac9a77655e",
+     "Hikari?"
+    ],
+    [
+     3636,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     3648,
+     "d32357eba1433c2ec4a42ad7b0c28e182f8a061d37594ba16cab18e932cd5ce1",
+     "Oh,{t0008} yeah…{t0040}\nSo… what's wrong?"
+    ],
+    [
+     3700,
+     "503f5ec67cc812094179824e5acab7557468a56985846e57409a3c0b2cd4664d",
+     "Sorry{t0018}{t0054}\nfor calling you out so suddenly{t0080}…{t0110}"
+    ],
+    [
+     3764,
+     "db7074e19050bb80b02a3e9f9172233baffdc4a4e7a4a55340e9c7bd4b60b4a9",
+     "Hikari…"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING03-3c19ce8a",
+   "lba": 109021,
+   "entries": [
+    [
+     1628,
+     "ee986ab1144cb9d6a88d382907dd809c0174ff936ac503e79411f638ed95f499",
+     "…{t0060}{t0080}"
+    ],
+    [
+     1648,
+     "ee986ab1144cb9d6a88d382907dd809c0174ff936ac503e79411f638ed95f499",
+     "…{t0060}{t0080}"
+    ],
+    [
+     1668,
+     "c51585c99ede14384f67390fdf97a7e563bded741fbea4c1aafa31d19d1d761b",
+     "Yes.{t0017}{t0095}\nEven so,{t0118}{t0146} I…{t0184}{t0254}\nI love you just as you are.{t0314}"
+    ],
+    [
+     1756,
+     "e13e75ddb91018198a90bf2b394b1391e60ad8e01d7aaec3acb2f3d7974104aa",
+     "Y-You think so?"
+    ],
+    [
+     1776,
+     "91558925b3c2af092ae06e0b7850d3e96fd05ee3b847748cbcb7dcca5f02a278",
+     "Hehe…{t0067}\nTrying to act cool?{t0153}\nThat's not like you.{t0197}"
+    ],
+    [
+     1848,
+     "d76ff7cd102dcac316e6a5531cfd2eedd2551aace0319b21d43b520fcb05cff7",
+     "Don't say that.\nEvery girl at this school\ndeserves to be blessed."
+    ],
+    [
+     1932,
+     "60296d0e52bfed80fce86c1afd6cc88ddc23af8abc96294bde7e271eeb8462c0",
+     "Should it really ring…{t0091}\nfor someone like me…?{t0124}"
+    ],
+    [
+     1988,
+     "a71178cfa78668f95877c9ab3dfe6c1511c2d2a90e3056302ab0b999df23e8fd",
+     "The Legendary Bell…\nIt isn't supposed to ring…"
+    ],
+    [
+     2036,
+     "686a2c97cafa58de914821a7e74e34edea36d3eb8d5c2f1e2eb3fa60ff43b0fd",
+     "I'm…{t0079}{t0128} so happy…{t0168}"
+    ],
+    [
+     2076,
+     "292b96c76cc8c50835b5bd690fe5a565c778bf800b210bf56629eb2d9b1f0bc3",
+     "Yeah,{t0020}{t0040} I love you."
+    ],
+    [
+     2108,
+     "b73b44909b4cba5488ebd9184014b60c010255e4e8db3b661cf8a076148be904",
+     "What?{t0067}{w0} No way…{t0159}\nMe?{t0240} Someone like me?{t0280}"
+    ],
+    [
+     2168,
+     "50fdcbc8f7864e7280c137f5766dee9e179224f0192bf66a81249f64577f90ee",
+     "Me too…\nI love you too, Minazuki."
+    ],
+    [
+     2216,
+     "6bb2395ca262fcf10bf497e0b34cd12e5af38ee2aaed787620dbf9a696ca1773",
+     "…I'm the worst.)"
+    ],
+    [
+     2240,
+     "fdd365c418cfe79806dfc5d93917ee7f2f67ab48bd0aa295217e32c55ffddfd8",
+     "Please understand!{t0027}{t0054}\nSo{t0058}…{t0090} goodbye!{t0102}"
+    ],
+    [
+     2304,
+     "8eb0f6032005151d3c614757e6b24ecda9307820b8df33ad539d917dcb56dfc3",
+     "I'm sorry!{t0046}{t0055}\nI just{t0086} can't betray{t0111}\nKotoko!{t0141}"
+    ],
+    [
+     2388,
+     "0540738d7ff2d050e6e3186aed5084995e6a1b4a9a72d3f80a9564cde8b5bb2a",
+     "Kotoko held her feelings back,{t0073}{t0095}\nall for my sake{t0178}…{t0180} for me.{t0188}"
+    ],
+    [
+     2476,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     2488,
+     "a93c2a99becae9bbfff767dd1940381a88412381f448d80990c15d6446b52771",
+     "Kotoko…{t0025}{t0058}\nShe was in love with you.{t0095}"
+    ],
+    [
+     2540,
+     "32fdb80483c0f63975bdbddd424568814d7ef4c0d0b7d054a1ca9ddcc7744b6f",
+     "Oh, yeah…"
+    ],
+    [
+     2560,
+     "a0102e0315d3adc290e5dfccf3ea05becfadcae3d65a33f863e453357b750054",
+     "Kotoko{t0031}…{t0060} was crying, wasn't she?{t0093}"
+    ],
+    [
+     2604,
+     "6c8d17f2c969f5a269e37e80dc20322422fce408ddce763523d03ceafefe580d",
+     "Hikari…{t0030}{t0050}\nI've always…"
+    ],
+    [
+     2656,
+     "565e1b599f0d7d12eacc5c28144a64995c72a7d04b44821ca519efb0167ed79b",
+     "…{t0040}"
+    ],
+    [
+     2672,
+     "e09e11212dc9fc3f9d298570b997abdeae965ae1785b9832c3a8a94e44d1681d",
+     "I was just with her.\nShe told me to come see you,\nand then ran off."
+    ],
+    [
+     2744,
+     "e4add64f961a05a2e091c28fa35a2d2967ff1ad0962c1433748d073ee623cfab",
+     "What happened to Kotoko?{t0055}"
+    ],
+    [
+     2772,
+     "db7074e19050bb80b02a3e9f9172233baffdc4a4e7a4a55340e9c7bd4b60b4a9",
+     "Hikari…"
+    ],
+    [
+     2784,
+     "8046d78b893d5a591491e5e91de69b93a805b4fe903368fe5ab358542e1b4082",
+     "Oh, Hikari's waiting.)"
+    ],
+    [
+     2808,
+     "4b8a649945ed819e7bc6a347b97f3ba79f58c9bd31a3f378ac6b2743254f1625",
+     "Then be a fool…{t0065}\nI…{t0129}\nI love you just the way you are.{t0172}"
+    ],
+    [
+     2880,
+     "a21658d93aaa0b0b13d0fe13fd9bd7719f8b739dea8baff218cba722f36322ba",
+     "I{t0010}{t0020} may be a fool…\nBecause I love you, Minazuki…"
+    ],
+    [
+     2952,
+     "7c3d93094236b4031f01d1628fcfed14c769c92cb11efe30ab6817f8ae0ea970",
+     "You're a fool…{t0049}{t0080}{w0}{t0095}\nSuch a fool!{t0123}"
+    ],
+    [
+     3012,
+     "7d6e58f80532e930a19d3bdefa6d25c600b91986a123b26a97f32f143e41fcab",
+     "You fool!{t0025}"
+    ],
+    [
+     3032,
+     "0f2e625a60db2b4e35928c35682688745111e202f1763417e72fc1986b64f36a",
+     "But…{t0060}{t0080}\nyou're the one I love, Minazuki.\nI can't lie about this…"
+    ],
+    [
+     3124,
+     "4a7529eae5c4baacf044a71363f51788303d8f29bd4e0b5bf4b374c418d3cd03",
+     "No{t0033}…{t0102}\nDon't you get it!?{t0120}{t0212}\nHikari is in love with you!{t0270}"
+    ],
+    [
+     3216,
+     "50a77edb3523734a752cfc4971b2dd91d439445a34d8b537f5c898547bcee02e",
+     "I'm in love with you, Minazuki."
+    ],
+    [
+     3252,
+     "9762d09f64acb4f9c58cd1af0c55762af8a52d000b1a269c4f11bd881e3efac1",
+     "{w0}!!{t0013}"
+    ],
+    [
+     3268,
+     "c11f65b68cd7c4556ef0c2eec57e0b4f07f0537b5fe1725f7e440d930503e1c8",
+     "For me…{t0040}{t0070}\nit has to be you, Minazuki,\nor no one!"
+    ],
+    [
+     3332,
+     "38dc6ccfdee2d37574784cb0142c776f2942cbead8a1b41c73af43f9ff020e95",
+     "You fool!{t0054}\nWhy…?{t0110}\nHurry and go to Hikari!{t0160}"
+    ],
+    [
+     3404,
+     "dba11c310f86667a89c383edae3d7744839b811e2411a6e045674b8bf494063d",
+     "Wait!{t0040}{t0070}\nWait, Minazuki!"
+    ],
+    [
+     3520,
+     "fe62e8103cc157160cf0def534f33c1229adebae1213a80e0caafeb1d72ad258",
+     "Stop!{t0023}{t0127}{w0}\nHikari{t0140}…{t0210}\nHikari is waiting for you.{t0282}{t0350}\nSo please!{t0373}{t0420}\nGo to Hikari!{t0468}{t0517}\nShe's waiting under the bell!{t0584}\n…{t0675}Goodbye!{t0700}"
+    ],
+    [
+     3728,
+     "7e332cf9fba43a4edbaf09bdd9f7f26625c425a121a8786f1d2b03fdb33e587b",
+     "Minazuki,{t0030}{t0050} I…"
+    ],
+    [
+     3764,
+     "70ee521b71a4c7a55be87b5071ae390a23d6cc88b9f423b008ef424614bedb8b",
+     "I'm sorry.{t0028}{t0070}\nBut{t0108}{t0115} let me say just this.{t0142}{t0226}\nI{t0299} love you.{t0332}"
+    ],
+    [
+     3876,
+     "cd23f36625018445ebef768a4493f3d27c8eec20ff51cd72301cd3cb6f99e498",
+     "Minazuki?"
+    ],
+    [
+     3892,
+     "08117eef31642fa4ffdc32e8a9b4a4e83a2e687faefa6a86e4a5c31efcafdb1d",
+     "I told myself I'd root for Hikari.{t0060}{t0119}\nThat's what I meant to do{t0159}…{t0261}\n{w0}And yet,{t0276}{t0336} why,{t0409} why do{t0435} I…{t0450}"
+    ],
+    [
+     4024,
+     "58b0e970a7154805b730c7b8b8c1de11e8ba344e7e958f428d8b770162b6c66a",
+     "Huh?"
+    ],
+    [
+     4036,
+     "af19b29e472b4ef15dd0fd509aea87f80d7201c38e4abfec2702ede1b1484b89",
+     "…I'm such a fool.{t0060}"
+    ],
+    [
+     4064,
+     "569336e546f9a4a8c93f044234767dc164172a5fb664126f41396462eaf9bd6d",
+     "Yeah.{t0020}{t0030} For Hikari's best friend,\nyou really had it in for me.{t0140}{t0160}\nI didn't know what to do."
+    ],
+    [
+     4160,
+     "e709cab43ee9fd07aec6eaa7dd4faf098cf8044b10014657ad1731d1efec4ef4",
+     "Hey,{t0055}\ndo you remember{t0137}\nwhen we first met?{t0156}"
+    ],
+    [
+     4220,
+     "f6796fc920a4b923d8f228a40249ea1cb0b1bf1c57603cbf26bcc844d2fe436e",
+     "How do I put it…{t0060}{t0070}\nIt doesn't sound like you, Minazuki."
+    ],
+    [
+     4280,
+     "255a5f523d6d1fce0560af4d52cf18f36c47a4f1f719291b82bb21141e7ff13d",
+     "However shaken I was,{t0062}\nhowever confused I got,{t0120}{t0140}\ncoming back here to take a deep breath{t0229}\nbrought me back to my senses.{t0277}{t0339}\n{w0}But…{t0381}\ntoday I say goodbye to this clubroom.{t0520}{t0553}\nFrom now on, I have to think{t0601}\nand act on my own…{t0649}"
+    ],
+    [
+     4532,
+     "e420643ff5605270c1b969e7c70bf1ea60bd60bfc44e0c729d224463340a8b0c",
+     "Who you really are?"
+    ],
+    [
+     4548,
+     "a329cd59653d9ec7f989bce9ed29aa65c68371c15d6c089a906ca1168349454f",
+     "You know,{t0062}\nonly when I was in this clubroom{t0139}\ncould I see a bit of who I really am.{t0235}"
+    ],
+    [
+     4636,
+     "8ae71f5952d6b65845082153ba128a3098b33e466d0a3b4787811ea019d7d0c4",
+     "Huh?{t0030}{t0050}\nMinazuki, why are you\njust standing there?"
+    ],
+    [
+     4700,
+     "84e8e394d4f3ce147460fa62ae06d0891265ec6a25fd200d7344f08e15f54946",
+     "…{t0056}"
+    ],
+    [
+     4716,
+     "a30de344f21af7f5b1efd3025e5f65c058dc378134c13626967702bd475d9726",
+     "The tea ceremony room…\nTime to say goodbye to it.\nIt's a little sad."
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING04-512d2d4a",
+   "lba": 109056,
+   "entries": [
+    [
+     1744,
+     "cb43781b4345a0dac1bc87b1581531366042658c4ecd508f7f78111fd82b5f60",
+     "Huh? Kotobuki.\n{w0}Come to think of it, I didn't see her.\nWhat happened?)"
+    ],
+    [
+     1824,
+     "2f53f4ce3321e5a7fe6011260d401abe6d05e49b0286f2bf9c8a72e77c4e828e",
+     "Oh,{t0040} you're right!{t0081}{t0103}\nThanks,{t0151}{s0}{r}{g0}{r}{w0}{s1}{w1}{r}\nMiyuki's{t0060} super happy!{t0141}"
+    ],
+    [
+     1932,
+     "06ac2718c3ef1239ebb2ff53dad5f91398259b70d37f3da2988f653b0bda6bc6",
+     "Yeah, totally."
+    ],
+    [
+     1948,
+     "337faeb82f9a766ad5d1b07ed9de0765d7c1257b006c1efa97d415d2612484ac",
+     "Is it…{t0038} really?{t0061}"
+    ],
+    [
+     1980,
+     "1ef510814167dd1e76a0688e70295ac1dfff76500b14eab9370b6a70f0f3ec40",
+     "Well, it rang, so we'll be fine."
+    ],
+    [
+     2016,
+     "0e15d35d3d81819ed2e66ecbeb39f93a0a0bcad232aa1a2dd8864400d9ebcb7a",
+     "W-W-W-What do we do?!{t0067}\nSince the bell broke,{t0122}\nis the legend off?{t0177} Or what?!{t0204}"
+    ],
+    [
+     2116,
+     "3d17450b0e61b2a5699d8aacee51b9cbb8f97cd3be700dad7bf13ae5ef009526",
+     "That scared me…"
+    ],
+    [
+     2140,
+     "2ca24023d872013aa8bd449ab1a87a378af41aba7b2aa7b19f7c53fe1eaacb26",
+     "Hanyaa!{t0027}{t0050}\nTh-{t0069}The bell fell from the sky!!{t0117}"
+    ],
+    [
+     2204,
+     "b29acd4049f3b04e248356cd712f0f9380175f244c08783fcc7c40f37aff6f5d",
+     "Hanya?{t0035}"
+    ],
+    [
+     2224,
+     "26e0c2d8969c473edc7e954e887ba08c71836d750fc92373561d8ed905a9e354",
+     "Kotobuki, look out!{t0030}"
+    ],
+    [
+     2252,
+     "95f76215bfcce2416e0fd410260a2783a9cb2fdb29d347fd0403e25929e2c4ef",
+     "Yeah,{t0010}{t0032} you're right.{t0093}\nThen,{t0114} let's go out right now{w0}…{t0187}"
+    ],
+    [
+     2340,
+     "09844ae8af3b84bbf822c4589e0e65cc26d077e5ac7b51b0b2d03ebf7245a1f3",
+     "A miracle even happened,\nso it's totally fine."
+    ],
+    [
+     2384,
+     "a071f02c4b2db5ca85ae5d7e68d756e3e8ca451192c0082553139c6891e46694",
+     "Ehehe.{t0045}\nI hope so.{t0109}"
+    ],
+    [
+     2428,
+     "47416f25cd2560db3b4aa4eedc0faf693bbf8f0342ecd0dfb221ac29a5f2ba34",
+     "With all your bad luck so far,\nmaybe things will get better now?"
+    ],
+    [
+     2488,
+     "2e157adf036f736e2656aaaee48079503382374f9f016be530a4848dea5d37fe",
+     "Oh,{t0015}{t0044} the Legendary Bell…{t0108}\nIt shouldn't even ring…{t0167}"
+    ],
+    [
+     2556,
+     "b22525806b8d476fbae6ea16a2dba9e659eb0daf79802e45f73e2802e83bebf3",
+     "I'm so happy…{t0070}\nMiyuki…{t0114}\nMiyuki's{t0132} the luckiest ever!{t0205}"
+    ],
+    [
+     2632,
+     "dae9bde95bc1b860193e608d4b2a89137bce54ec2f351adb6feff04da89e4fef",
+     "Because being with you\n{w0}makes me happy, Kotobuki."
+    ],
+    [
+     2684,
+     "86ed21d7685196b0eeb23efe5e644439f0d1b5e982891cf6165e8862354adc6d",
+     "Because…{t0053}\nBut Miyuki is…{t0115}\nWhen you're with Miyuki…{t0190}"
+    ],
+    [
+     2756,
+     "47c658ad6a8b87181eb9dbef13539744959f5e0a41d5fe5f56e616a71f3e96fa",
+     "I said I love you too, Kotobuki,{t0080}{t0100} so…"
+    ],
+    [
+     2800,
+     "6f99b3f2d178389448f59f5b2ef73d8d43951e8c182d8c273b97595fbf03450c",
+     "Huh?{t0018}{t0055}\nW-{t0073}What did you{t0100} just say?{t0140}"
+    ],
+    [
+     2860,
+     "5f2e4f7ebe397b131c281bdd622b9a13b923900ecc3f511f195b951c9e47312f",
+     "…{t0050}I love you too, Kotobuki."
+    ],
+    [
+     2904,
+     "8a9f3471941b9c6dcec9ce9f861f642af305030260ffb22964b6c04393de7ba2",
+     "{w0}No,{t0027} I know your answer.{t0085}{t0113}\n{w1}With all these weird things happening,{t0176}\nno one would ever want to be with{t0300}\nsuch an unlucky girl.{t0340}{t0363}\nBut if I don't say it…{t0427}\nMiyuki'll stay unlucky forever…{t0507}\nSo,{t0518} that's why…{t0576}"
+    ],
+    [
+     3160,
+     "6d106f0c9436b189d707e04e0babced62e1f55adf1896e47b6d862dba59103cb",
+     "Miyuki's not scared anymore,{t0099}\nso I'll just say it right out.{t0163}\n…{t0196}Miyuki{t0216} loves you!{t0286}"
+    ],
+    [
+     3292,
+     "b734b0476135e34f139f458f592a1fb55a4c8e42a3320c2f6cb477773f987742",
+     "!?{t0010}{t0050}"
+    ],
+    [
+     3312,
+     "913fb4817f5d1810692df11b9c8be843c0546ce7b6206b6adf9962e84961c8c5",
+     "…And Miyuki made it in time.{t0102}\nI missed the ceremony,{t0186}\nbut I got to see you like this!{t0252}"
+    ],
+    [
+     3428,
+     "92afb1b7066d47e4a3d29c3867c025d607822bd1405ccc88a11b4b634bd3bdb8",
+     "Kotobuki,{t0030}{t0040}\nwhat on earth{t0090}…{t0150}{t0180}"
+    ],
+    [
+     3488,
+     "af7ea73d08e7d28f49e415b843997e0a2b94450eaf415cd3ccdeca8699b242c5",
+     "…But, you know!{t0094}\nMiyuki did her best!{t0123}\n…{t0137}I figured{t0188}\nGod must be testing Miyuki,{t0298}\nto see if Miyuki deserves happiness,{t0413}\nand if Miyuki'll keep trying{t0512}\nwithout giving up{t0563}…{t0595}"
+    ],
+    [
+     3732,
+     "e8265a2a1a1cb8986310b0903b5c2ebc71be724dab11bbc26484ed811b20881e",
+     "Kotobuki…"
+    ],
+    [
+     3748,
+     "7b659e2030f7a66353e001e0456496dd0a6b93bbdb096df4a950783e154696da",
+     "All kinds of things!{t0070}\nLike a tennis rally,{t0120}\ntrucks bounced me around,{t0183}\nand when I thought it was over,{t0227}\nI landed in a truck and got carried off,{t0305}\njumped into a river when it stopped,{t0406}\nand got fished out by some guy…{t0485}\nAnd there was way more…{t0533}\nAnyway, I had the worst time{t0612}\nI've ever had in my life!{t0710}"
+    ],
+    [
+     4084,
+     "3a834a82d39746411860639d773b7d2ac2568f1e1a519c0c27a7e655b8e938e7",
+     "W-What happened, Kotobuki?{t0080}{t0100}\nAre you okay?\nWhat on earth happened?"
+    ],
+    [
+     4148,
+     "f2cec186c188e6198d5bb10bc7c877a76c3dc1706a4cf8859f153f097dd2438e",
+     "…{w0}Uuu,{t0080}{w1}{t0084} waaah!!!{t0094}"
+    ],
+    [
+     4200,
+     "fbf7f56c74f41c10793fc8cbfaa4e043562c8dc43880b820472ea6a15af5e779",
+     "Kotobuki?{t0040}{t0070}"
+    ],
+    [
+     4224,
+     "3148285237f539375d244137b12ac0202b49aaa735d3904dffd618fe2e186a77",
+     "…Here is{t0030}{t0060} fine.{t0094}"
+    ],
+    [
+     4268,
+     "9412254ba53cf36ba2d162b0516eda02c9dfad7863a20949572bc130666f7787",
+     "O-{t0040}Okay.{t0060}"
+    ],
+    [
+     4292,
+     "0fb5f326378535bc9bb824bdae697c20a886cc8e71e924723e04e59917e50f87",
+     "I'm fine, so please.{t0065}{t0087}\n{w0}Let's go to the courtyard.{t0135}"
+    ],
+    [
+     4356,
+     "4c851715edb2c89fec93edb90011799e08ff1d95e3f34c587d141af1bfc225a6",
+     "Huh? The courtyard?{t0070}{t0100}\nForget that, let's go to the nurse{t0140}…{t0200}{t0220}"
+    ],
+    [
+     4424,
+     "73a65a6267e90af14b7d8f58070c0b4a63056bd932b493bf746973b23054909a",
+     "…{w0}Let's go to the courtyard.{t0039}"
+    ],
+    [
+     4456,
+     "1e5ee4256453440eafbf9bb3ef6c0297acd24cc2f6f2028241a2a4cb73b90743",
+     "Huh?{t0010}{t0050}"
+    ],
+    [
+     4476,
+     "033b2a7f7788ce7c3f56df42057242587ac53e4ab982fd03f0398f3641cdfdab",
+     "…I see.{t0036}\n…{t0070}{w0}Still, I'm glad I made it{t0167}."
+    ],
+    [
+     4548,
+     "abd31fc1aefe355706f7786e409adb6790bb3a95f528ea79ff919421687244b8",
+     "Y-{t0020}Yeah.{t0050}{t0070}\nToo bad, you missed it."
+    ],
+    [
+     4612,
+     "df11a6a358900845407cbf8b4569629531224f871ba1525620a542c28562ed2d",
+     "…I'm fine, I'm fine.{t0075}\n…{t0095}Anyway,{t0123}\ngraduation's over, huh?{t0192}"
+    ],
+    [
+     4700,
+     "a8f534a54595a9316207f24a5a1cef8b67803ae4d3e6f0a01c28237eb72134f3",
+     "Are you okay?{t0030}{t0060}"
+    ],
+    [
+     4724,
+     "042b4de0a37267412011d501500307dafb04eaec6e0f00d18570a103ce9db197",
+     "{w0}Haa,{t0019} haa,{t0039} pant,{t0061} pant.{t0078}"
+    ],
+    [
+     4776,
+     "3ed93efa0762101cd1ab79badc1ef07dac8d9b331e293f880cb8fa2bc7813fd3",
+     "Heeey!{t0036}\nWait up!{t0081}\nPleeease!{t0116}"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING05-146c5dc8",
+   "lba": 109092,
+   "entries": [
+    [
+     1700,
+     "bd19161a245b5bf7b74279fae432dbbe527da7deb9d1e0ba7a0c71daa00ca4ed",
+     "…Yeah."
+    ],
+    [
+     1716,
+     "a5c82bafb3ceeb7de71d0966fdb61aa087fe35bd37e22f4f74acb2938251a317",
+     "I'll tell you someday.{t0052}{t0077}\nIt's a long story.{t0105}{t0143}\nAnd we have plenty of time ahead.{t0210}"
+    ],
+    [
+     1824,
+     "d953e0e9611eb026a1eed3515a19d01fde04dbbb6b6d0ca733f4cce196d25819",
+     "Even if you say not to mind…"
+    ],
+    [
+     1860,
+     "c74d458a9bb3ce7e39086531667b737dc9da9cfbfc084f8a406bee9fd0bf7c6e",
+     "O-{t0025}Oh, that.{t0036}{t0057}\nDon't mind that.{t0083}"
+    ],
+    [
+     1912,
+     "514b56eb0c2090ad3b5aecfc40a4d5d020346ae151b6e2cb8d2bead1d2fdf454",
+     "By the way,\ndidn't that weird guy in shades\n{w0}call you \"Big Sis\" just now?"
+    ],
+    [
+     1992,
+     "59046828b405f954a79292e9e9d6fb7d62b322cfe92fd99819bd692710d3eb67",
+     "Guh!)"
+    ],
+    [
+     2008,
+     "68d6666a5e01890f556b1201a7b1c12e9aff9738fd3c4bb136c688ae91d0b259",
+     "I love you!{t0046}"
+    ],
+    [
+     2032,
+     "d6a4e79b56c212bb6e83b3632ed432fc67c2aff81a7fc3d2f1c77cf669cea254",
+     "?"
+    ],
+    [
+     2040,
+     "4eb82e39bb14dd2672c2650e0bfe6c54a826396c0f5963a1f619c7fe4f99b5f9",
+     "Yeah{t0021}… {t0084}I'm so happy{t0103}…{t0110}{t0130}\n…{t0150}\n{r}{g0}{r}.{t0008}"
+    ],
+    [
+     2116,
+     "44bf237bba8203624ace23eb385d2cb4319a21f541528e9455b5e36a828944b9",
+     "Oh, the broken bell is ringing…\nEven God must be\ncheering for us."
+    ],
+    [
+     2200,
+     "a3108bf473a65bd345a4a862dfd4bf0cb04e8af5dd601927b4154ecc7370a212",
+     "Thank you{t0043}…{t0100}\nI'm so happy{t0119}…{t0150}"
+    ],
+    [
+     2256,
+     "ebf21e3ef68a191f016dd100bab1de1dc2e578c3016d96c2340c09105a25b376",
+     "Don't say \"someone like me\" -\nit's because it's you, Ichimonji.{w0}\nYou're always so positive and full\nof energy. That's why I love you."
+    ],
+    [
+     2368,
+     "0e3540ca1f7fb2aadc171d897ba7752149a3dd8de4836be9c785c5aa492a097c",
+     "…Really?{t0033}{t0083}\nEven{t0110} someone like me,{t0154} like me{t0186}…?{t0210}"
+    ],
+    [
+     2448,
+     "6f5f9b1326a4df66528f75d8a8f61d75136a00079de34c4ecaaf732721db1180",
+     "I love you too, Ichimonji."
+    ],
+    [
+     2488,
+     "72abf0a57abf47dc1ab1f62fd3da19e84fd744252f08d94fbece8cc6276750fb",
+     "Huh?{t0027}"
+    ],
+    [
+     2504,
+     "0e53f5bbd6bde18b9737c13e18373d28df0495dec04a715c11d3ad84f7e5a403",
+     "Oh…\nIchimonji, the truth is, I…"
+    ],
+    [
+     2544,
+     "934b45f06b4a75cfa91ab4d5e0afab3cef9022cea960aad2629f1a5e1cc715a4",
+     "I{t0028}…{t0070}{w0}{t0083}\nI really love you!{t0121}{t0162}\nI want{t0190} to be with you forever!{t0231}"
+    ],
+    [
+     2656,
+     "0f94ff28d483b567f05f7c0e799be6f6a07b06ea60d6bd969eb9bda2718eaa31",
+     "Huh?!"
+    ],
+    [
+     2668,
+     "25e1798c19cccb7c43390437079b8ec0b07910e67f00a1a5df23658a8efba0f7",
+     "…I{t0049} really agonized over this.{t0076}{t0108}\nI couldn't sleep last night{t0157}…\n{w0}…{t0231}So,{t0242} I{t0271} made up my mind.{t0292}{t0339}\nJust for closure,{t0396} I want you,{t0415}{t0464}\nI want you to know how I feel!{t0507}"
+    ],
+    [
+     2896,
+     "b75a4501e4f35b65e3acc15b29a93503afb7412fae16f83a360fdc1528346688",
+     "Because{t0060} I realized it was you -{t0108}{t0145}\nthat boy from back then{t0189}{t0234}\nwho I could{t0269} never forget.{t0302}"
+    ],
+    [
+     3028,
+     "61034cd598daf96ceb37de045705a20a3d686db01233c59b1e8a2558a24212f6",
+     "Don't say it!{t0029}{w0}{t0077}\nIt's fine,{t0098} you're just kind{t0130}…{t0186}\nJust{t0194} listen.{t0203}{w1}{t0251}\nEven I{t0270} tried giving up once,{t0289}{t0330}\nthinking it couldn't be helped{t0371}…{t0417}\nBut{t0440} I just couldn't{t0459}…{t0490}"
+    ],
+    [
+     3260,
+     "daae7cf5a6cdf1a4dd2167ca543fcd54396d9b5d85070fdaf4f34501277cd257",
+     "That's not it. I…"
+    ],
+    [
+     3296,
+     "d2e1780b916c360c5f639e3f00e842426ea7590f182c1e03bb1283027c868531",
+     "No, that's not what I mean.{t0066}\nNot just because we go here…{t0120}\nor because we're classmates…{t0171}\nor because we're friends…{t0228}"
+    ],
+    [
+     3424,
+     "d19edfab6fb65bc1592c6eb043556296886e6a31c45b1806bb08bb0941cf0e3f",
+     "Come on…\nEven after we graduate,\nwe can still hang out like always."
+    ],
+    [
+     3484,
+     "435741cd6a13041ea971b2253e0a8930685d6573af5154a84bfc651c370e3b54",
+     "…Even so,{t0021}{t0054}\nyou asked someone like me out,{t0108}\nnever got tired of me,{t0149}{w0}\nand stayed by my side{t0203}…{t0251}\nThese 3 years were fun thanks to you.{t0340}{w1}{t0386}\nSo{t0426} I don't want to part{t0470}{w2}{t0495} today!{t0515}"
+    ],
+    [
+     3720,
+     "2e21ff6f7feaee9d9322fc9daa9fc37d00c6ae55c216400e700b3ca0e5816017",
+     "My family has it tough{t0091}…{t0138}\nI had my jobs,{t0164}\nso I couldn't hang out{t0215}\nas freely as everyone else{t0261}…{t0308}\nSomeone like me,{t0353} like me{t0367}…{t0390}"
+    ],
+    [
+     3892,
+     "bbad651e221ddaaa46bef408a6333c8d151bc86ef71befcb38b801053be471df",
+     "My family has it tough{t0073}…{t0114}\nI had my jobs,{t0138}\nso I couldn't hang out{t0191}\nas freely as everyone else{t0232}…\n…{t0283}And my brother's how he is.{t0317}\nSomeone like me,{t0426} like me…{t0444}"
+    ],
+    [
+     4092,
+     "da5a548c6f17d223262319e522205f4ad4af8c049550212deb73e2df65bad5c9",
+     "Why?"
+    ],
+    [
+     4108,
+     "5ebe8176c7a23265fb342776b6ccc4be0e99a70a67e6f346b2cf40c77c5616e3",
+     "…I{t0024}… I…{t0089}\n…{t0161}I don't want to graduate.{t0210}"
+    ],
+    [
+     4184,
+     "99d6866bb51b8dac1c46d4b6b126e3333c49fcc2b005f27603f6dbf0ab904750",
+     "Why apologize?\nI had fun thanks to you.\nI should be thanking you."
+    ],
+    [
+     4272,
+     "30de1ffecafb3e6fe6dcfaf35c2ea24d183131163c9319f3aac876b71ad0691e",
+     "I was always{t0064}\ncausing you trouble{t0097}…{t0155}\nSorry{t0194} for these 3 years{t0222}…{t0240}"
+    ],
+    [
+     4372,
+     "91763e518d19016b542509d06353c4f66ec1181d55bc4b99f614789e5d975095",
+     "Don't worry about that.\n…Anyway, what did you need?"
+    ],
+    [
+     4436,
+     "ec2de858b9b7ecb59e71be3609509bc973214c4a93289770a9233294f0f0c9fa",
+     "…Um,{t0022}\n…{t0091}The ceremony's about to start{t0126}{t0142}\nand things are hectic{t0169}… {t0206}Well,{t0222}\n…{t0299}Sorry{t0327} for calling you out.{t0351}"
+    ],
+    [
+     4588,
+     "5d35a5c27d3a81465195a51ced2322182d0dad70b8c97a3d79b9196e8500f0a7",
+     "…Ichimonji."
+    ],
+    [
+     4608,
+     "36ee1202060a183156070b544879bd3e129adf5647b1a3fdf400aa62551a24cf",
+     "This is all we can do.{t0064}{t0095}\nThe rest is up to you, Big Sis{t0144}…\n…{t0198}It's fine.{t0235} Good luck,{t0263} Akane.{t0283}"
+    ],
+    [
+     4748,
+     "3eb30981183065947b2386943c4c849ff2e580a226a49d3bd414198cd4e4cad7",
+     "Yeah{t0023}…{t0050}\n{w3}C-Come on, Boss, this way{t0103}…{t0130}"
+    ],
+    [
+     4812,
+     "3f648caa57ed2d5bf4304aef60219853118f131209b7e1769f22f29a5849f9f8",
+     "C'mon,{t0035} let's get him outside quick!{t0077}"
+    ],
+    [
+     4856,
+     "52633e2a406c0a5963b9df1f72a7bca60d0c8ee52f06692b19dff070a3e83273",
+     "Y-{t0037}You punks,{t0083} you think you'll{t0102}{t0132}\nget away with this{t0163}…?!{t0208}\n{w2}Ugh,{t0247} l-let go,{t0283} let go of me!{t0314}"
+    ],
+    [
+     4980,
+     "7c0591b42dd129796a6c781e78f6fcd9555a2dc11506cc7d75b3b31eb4a85c0e",
+     "{w1}Do it for Big Sis's sake!{t0077}"
+    ],
+    [
+     5016,
+     "6286d63bc3d08b7cc38ae2d380bb298d370455f8df2a58573ebd5dec9c5380c2",
+     "Please hold back!{t0047}"
+    ],
+    [
+     5044,
+     "015fa70abbf8d1024199cf035fe68d2388df4b5622a7db902acb1b0e5b22cb9f",
+     "Big Boss!{t0080}"
+    ],
+    [
+     5064,
+     "d1cd251a847bad91e2bf204a8919e3a360fe61cb313eb2a53cdcd0d6e9fbc2ae",
+     "Y-{t0041}You jerk,{t0086} why are you here?!{t0107}{t0146}\n{w0}G-{t0181}Graaah,{t0222} Akane!!{t0236}{t0269}\nI-{t0293}I won't{t0331} allow this!!{t0364}"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING06-042ce085",
+   "lba": 109125,
+   "entries": [
+    [
+     1520,
+     "20ce1c5ba7d8f63c333ba6e99ba767babcb0c21ed009e4e6d3d0b5e7f59a69af",
+     "Why, isn't it obvious?{t0053}\n{t0081}Right,{t0090} {t0105}fairies!{t0128}"
+    ],
+    [
+     1604,
+     "7fc2fab3518615533cc55146a0af442184b7ae3c883386f903bd0d8016448829",
+     "Huh? Who on earth rang it?"
+    ],
+    [
+     1624,
+     "15def30dde9635bd18c85fcbfbe50434957b3b015fc4d16b3cff910535294006",
+     "{t0050}The bell really did{t0072}\n{t0093}ring just to\ngive us its blessing.{t0196}"
+    ],
+    [
+     1708,
+     "cb573785eba5be8619eaface25fe6742cd1a11dcbc496be62eb35470ecc64d09",
+     "Huh? What's wrong, Shirayuki?"
+    ],
+    [
+     1740,
+     "68992711e0160332aaaeb15f9058958a91369f4855c4ae6eda9c28cd4a1cd49f",
+     "{t0000}Yes,{t0010}\n{t0050}my prince{t0090}…{t0120}\n{t0240}Oh{t0250}…{t0285} I see{t0295}…{t0325}\n{t0340}It really was you all along.{t0375}"
+    ],
+    [
+     1872,
+     "01d4e16c7092d0eee2ee86cf8efa45a83791702c175e82ff8df5a74bf9df15de",
+     "Come on, let's go."
+    ],
+    [
+     1892,
+     "0272567002d4cc0377e4853dfaaeadda17518edd03db58a4c35b2f1895581fde",
+     "{t0000}…Okay.{t0010}"
+    ],
+    [
+     1916,
+     "aefff5c883209d8643e5e06a8b53ff5ca10e9045db9d9350503f08fbde95d74e",
+     "It's because you believed in it.\nIn the legend of this bell."
+    ],
+    [
+     1964,
+     "13fc4e4efa99c10d6566195407b5ee4e6530d3bb04650198112d4852a645f553",
+     "{t0000}…{t0030}{t0070}I believed it would ring.{t0140}\n{t0170}No,{t0190} {t0220}I wanted it to ring.{t0270}\n{t0315}To think it really would{t0370}…{t0400}"
+    ],
+    [
+     2112,
+     "68de40776cd39b5f4478a3e40441891a7efdc478938abdf52bdf52cf7c69d035",
+     "The Legendary Bell…"
+    ],
+    [
+     2132,
+     "e117fdf65350bfe090667e8d10ceebacc6994dd1389894264001b00cc84ec7ce",
+     "{t0000}I-I'm so happy{t0030}…{t0060}"
+    ],
+    [
+     2172,
+     "6266b62b4e0d0e4826ea18fd8b93fd74163a28592c5d77a65f62961e678b28cd",
+     "Shirayuki,\n…I love you too."
+    ],
+    [
+     2212,
+     "0af7768aa9d9d7fd7687cb8e5bf0171d8bb00cab5e6a526fa0eaf15eea8b1d1c",
+     "{t0000}!!"
+    ],
+    [
+     2228,
+     "25cb5c11fb715bd99d6b520e49d4d91ae7ef66809d7a628c1527a6973ed0c67b",
+     "Shirayuki.\nTo me, you're a princess."
+    ],
+    [
+     2744,
+     "51eb2e9570cf4f5bb9abb6aa13d244a6e12770a0f5a8b28202cae0e9275dd3f3",
+     "…"
+    ],
+    [
+     2756,
+     "7a6788ebdb25279ef3613795950a7c2aa443cda15db4788add09d93ff02219cd",
+     "{t0000}And these 3 years with you{t0060}…{t0090}"
+    ],
+    [
+     2808,
+     "55db2d37263175a5b08dbd2d0e2a1a9c528c5a2fd8bf824b2d4d27222d0aab03",
+     "{t0000}And my childhood memories{t0060}…{t0080}"
+    ],
+    [
+     2856,
+     "217f5e9cb43db74f735d23d2099e2c849c1749fd5971f2f1a8fbcf93c6683a87",
+     "{t0000}And my childhood{t0025} {t0040}memories with you{t0080}…{t0110}"
+    ],
+    [
+     3176,
+     "9cb37e2ca05e3f5ccf15c246b84c43caf28edb2252ccab0f37ed1fc0be55720e",
+     "Shirayuki…"
+    ],
+    [
+     3196,
+     "dad4d2635f3585c4f0aff1601114dbe9bfe666813b4b926c0c7772c62b84eec5",
+     "{t0000}Deep down, I do know.{t0035}\n{t0065}That the fairies{t0100}\n{t0135}aren't really real{t0165}…{t0195}"
+    ],
+    [
+     3296,
+     "0b725df43356274074bb963f7bc4b4afc23112a767c99579f2866fedb88699a9",
+     "W-Well…"
+    ],
+    [
+     3316,
+     "5ed8042ef2fb39c6524f0361f304ca2aa66116d9c527e99e2599ad26901b50a4",
+     "{t0000}Because{t0010}\n{t0020}whenever{t0035} {t0055}I'm in trouble,{t0085}\n{t0095}I talk to the fairies right away{t0165}…{t0195}"
+    ],
+    [
+     3432,
+     "698bceb8b2cde22b3e18c7997b79111a01188443db7d58daa8772fe9dfeca06c",
+     "Huh?"
+    ],
+    [
+     3440,
+     "49596211bac7fbc1e96dbd38491afef5ce6b450d6511faf31f05be24e6185bc5",
+     "{t0000}I{t0020}…\n{t0070}…{t0100}\n{t0135}{w1}I-{t0140}{t0200}I'm{t0215} {t0240}a strange girl, aren't I?{t0290}"
+    ],
+    [
+     3544,
+     "39fe4403c4b3e5914e78491d67f284803e57e88e682bd690f0db4ea9efaa1787",
+     "W-What is it?"
+    ],
+    [
+     3560,
+     "e7173d69ed9da71e2ae80cef5b5decbfa25faf1b69e2b08db85d0118045283fa",
+     "{t0000}Excuse me.{t0025}\n{t0060}There's something I must tell you{t0135}…{t0165}"
+    ],
+    [
+     3632,
+     "8f6aa1f86accf8ec9636212463ca198d0bc8ef6f178316989d69b41f618ae3fa",
+     "Oh, um…"
+    ],
+    [
+     3648,
+     "f53a0bc4bb3694133297a2afbe39d4be83bb25a9bf5b7377c2674136177973c5",
+     "{s0}{r}{g0}{r}."
+    ],
+    [
+     3660,
+     "c2415b056881c6614dfcedbfa5d016a7311b14c3ee648121d35b7623bd1fa889",
+     "Shirayuki."
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING07-dbe76feb",
+   "lba": 109156,
+   "entries": [
+    [
+     1576,
+     "36715a0db82dfed3cebfb77240a999689b9a75e47453710dab9c549718e0684c",
+     "Yeah!"
+    ],
+    [
+     1588,
+     "9d084f2312d6747cdff323ad2baddc986a049bb6bf07b2f575224ac0498237e9",
+     "{t0000}All right,{t0005}\n{t0023}let's go eat{t0051} {t0055}to celebrate!{t0098}"
+    ],
+    [
+     1660,
+     "8b95de8eb5be7806d9a8b2c594ace198e0243c608fc90277538fc72ef3a6a374",
+     "You bet!"
+    ],
+    [
+     1676,
+     "06940ea744f138d54f2e1fda6b05ba063eab464c4bd7ad662e5f7d9d3ae11e26",
+     "{t0000}Who cares about some legend?{t0068}\n{t0090}'Cause{t0099} {t0123}even without stuff like that,{t0173}\n{t0188}we're gonna have a blast together!{t0268}\n{t0284}Right?{t0302}"
+    ],
+    [
+     1848,
+     "f051cca72a8da0a03899dae732f1ffd11e32ab467a5799507d3825febc4a1cc4",
+     "Just \"huh\"…?"
+    ],
+    [
+     1868,
+     "fa15f473f8d9274aa557726e497eab3d862027a1a863626ec9f08b24a0d1c891",
+     "{t0000}Huh.{t0024}"
+    ],
+    [
+     1888,
+     "59a2fd0ed6e50ba08370ebc07ca6325b9b6a085a878e267dba39461c94bf0f4d",
+     "You don't know, Akai?\nA couple who confesses while the\nbell rings will be happy forever."
+    ],
+    [
+     1984,
+     "99ecaa89949e9712eff3cee38cd27f33d9272ec9403d2bc7ddd52b359fdbc618",
+     "{t0000}Huh?{t0003} {t0014}What's that?{t0040}"
+    ],
+    [
+     2028,
+     "1f50ea4a146a9b0de9b3ca16b3b9cfbcc2e33c773f8a548d60bf5003cae87485",
+     "Even the bell that's not\nsupposed to ring is ringing…"
+    ],
+    [
+     2072,
+     "7a99766ab7ee33387a90043156a3b32c3aa61f6b2be9e22b2ba533aed99a0145",
+     "{t0000}And that{t0006} {t0018}concludes my{t0054} {t0065}speech!{t0080}\n{t0111}Class Rep and{t0148} {t0158}Prez,{t0192} {t0211}Homura Akai!{t0243}"
+    ],
+    [
+     2196,
+     "3c32ab9e5c12d6e365f98ef9c850a272cdbecb62d7a8162688bfb0b94d21c827",
+     "I mean…\nI… I like you, Akai."
+    ],
+    [
+     2240,
+     "0f9c60fc7c5800db49f3351cd4854bc9d3acfc6bdbc94cfa45be425cf6d145a1",
+     "{t0000}Huh{t0010}…{t0040}"
+    ],
+    [
+     2268,
+     "60004594c8f574134292e8baf0f6d0a6694b9e55477984de0c294b3f4ed3c77a",
+     "Uh, well…\nLet's keep hanging out forever,\nAkai."
+    ],
+    [
+     2332,
+     "b4318d8bf444d28b90045b047b8306f19d82b70ed7b368e6b7e870dbbb10c4ae",
+     "{t0000}Oh{t0004}…{t0034}"
+    ],
+    [
+     2360,
+     "eb7f686e37da824d9b670757c39e61d169d9cbc8e1909ed1cdf0bb07b50230b1",
+     "Akai."
+    ],
+    [
+     2372,
+     "0e954257f37eea3f5cab1cbd9ad6d29cd843f154e34e1af0e0b1ba8ac08f39ba",
+     "Akai…)"
+    ],
+    [
+     2388,
+     "6f57e399ddce99ac3dbcbde1edec5b01bd1fcba983a15a5c76f95b2683f13e20",
+     "{t0000}{s0}{r}{g0}{r}.\n{w0}{s1}{w1}{r}{t0000}I wanna{t0008} {t0052}hang out with you forever.{t0091}\n{t0147}Hey,{t0152} {t0180}stay{t0188} {t0201}with me forever!{t0227}"
+    ],
+    [
+     2528,
+     "4a47f23bea9d498d130f1e28d788bc67b8748e72d5c3d738fc45f1affffa5f8f",
+     "{t0000}…{t0010}\n{t0035}{w4}I mean,{t0050} {t0080}what I wanna say is{t0121}…{w5}{t0130}\n{t0188}What I{t0202} {t0228}wanna say is{t0251}…{t0281}"
+    ],
+    [
+     2664,
+     "f3521aa1022741cff499b6e85ebe3e1e43ac60201488980982fc7503daa802ed",
+     "{t0000}Man,{t0055} {t0076}it's hot.{t0131}\n{t0149}{w3}When I think about you,{t0201}\n{t0222}like,{t0231} {t0249}it gets all hot right here!{t0305}"
+    ],
+    [
+     2792,
+     "eaea447ee8f603d12a39ed3b0453c85285e7474679d7d60d8ef5d625c24cee85",
+     "Huh?)"
+    ],
+    [
+     2804,
+     "e5c029ef5a075fa61c405c8b396e3346e4dd0d6e4daf3803ed01d64bc3e929c3",
+     "{t0000}Uh,{t0014} {t0033}um,{t0043} {t0088}y'know{t0103}…\n{t0141}What I wanna say is{t0199}…\n{t0248}The festivals were only so fun{t0314}\n{t0339}because you were there with me.{t0382}\n{t0419}And{t0442} {t0451}the school trip too, of course.{t0489}"
+    ],
+    [
+     3044,
+     "a8c4100354b70568c294fb3deb8974ac2a06b1bf048be68500e93255c6256e61",
+     "…)"
+    ],
+    [
+     3056,
+     "d9eb5e6f8a1cc6706bf66b37b500e78d5bf84dbe59c8eec0f8a9c1f372f29166",
+     "{t0000}Yeah,{t0005}… {t0039}it was fun.{t0068}\n{t0093}Ah,{t0110} {t0135}well,{t0152}\n{t0157}none of that{t0181} {t0192}really matters.{t0227}\n{t0260}{w2}No,{t0278} {t0305}it does!{t0320}\n{t0359}{w3}Dammit!{t0374} {t0401}I can't say it right!{t0432}"
+    ],
+    [
+     3284,
+     "7416a6eccba2508bd06d43e73a128d0f44b06eab918175109539ffe245b71e66",
+     "{t0000}{w0}Nyahahaha!{t0025}\n{t0041}{w1}I don't remember all of it, though.{t0100}\n{t0125}The sports fest,{t0159} {t0161}the culture fest,{t0192}\n{t0206}aside from being stuck at a desk{t0281}\n{t0280}in class cramming all day,{t0362}\n{t0368}it{t0380} {t0400}was super fun.{t0423}"
+    ],
+    [
+     3532,
+     "f4bcc58c7695e4038dfb0a90e2fc9a820e531d36b2d3a9b4d179a4ea45527da4",
+     "!?)"
+    ],
+    [
+     3544,
+     "c56ec7b1262e90562924e7e2af144ef3f22be6b78715d0bc08e78aed474f79d9",
+     "{t0000}Enough of the stiff speech.{t0100}\n{t0125}For me,{t0142} {t0156}these 3 years were a blast.{t0219}"
+    ],
+    [
+     3648,
+     "b039fb7c6e48d99f603665f19150f270da532cc926a13ac72edd9a55c7534c17",
+     "That's a proper speech.)"
+    ],
+    [
+     3672,
+     "f9f6fa378b34a2249432272b1192031070a0fa5fbef9b972a0e0e6f7687f4965",
+     "{t0000}Today, we graduates{t0047}\n{t0065}leave{t0069} {t0090}Hibikino High School{t0145}\n{t0158}and step out into the world.{t0200}\n{t0236}The joy{t0253} {t0268}of graduating\nunder your warm watch{t0373}\n{t0382}now{t0395} {t0408}fills our hearts{t0464}…{t0494}"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING08-c051db9c",
+   "lba": 109188,
+   "entries": [
+    [
+     1608,
+     "1264af6f67899c39b615632a0787153c373ceed613745ecb72a9a6bf5fa6407c",
+     "{t0000}Just the two of us{t0024}…{t0054}"
+    ],
+    [
+     1644,
+     "4d5604c87f92407e0c90130e0cfe12df2558f613f7b9d405d1530b0da9f1d238",
+     "Just you and me, Yae…"
+    ],
+    [
+     1668,
+     "235323a725639564dc361441914a2d549163ba216b246ebfceb00e5254da8284",
+     "{t0000}Yeah{t0007}…\n{t0060}Our last{t0080} {t0115}high school memory{t0150}…{t0180}"
+    ],
+    [
+     1748,
+     "97650ba00a03bba61f34c460eaa1d573f7961b19a89b05bec440d33728341326",
+     "It's a much better memory\nthan going to the ceremony."
+    ],
+    [
+     1796,
+     "dbbb1983c7d3864ef1fce87806a0481a0057b1281c23b30859901f78844ebf3c",
+     "{t0000}…Yeah.{t0008}\n{t0040}…{t0080}Let's do it.{t0090}"
+    ],
+    [
+     1852,
+     "de72ac98fe8c97c52d584706bb616501b819a2e0fd0db57238343737cd246044",
+     "Who cares if we get in trouble?\nLet's stay here a little longer."
+    ],
+    [
+     1908,
+     "9dddd5bdaf5ce7c7435a898693b328d3b0965667f298950a1093364b8a3f1117",
+     "{t0000}Huh?{t0005}"
+    ],
+    [
+     1928,
+     "cfbb4f0e790b66fb7838f2faefe55bdff35a894039fbf69a9750c746a19e408a",
+     "…Want to skip it, Yae?"
+    ],
+    [
+     1964,
+     "d6e5edf91aea694a834043dcf2ab410410dd292a4425d044491d9fb681f6449a",
+     "{t0000}Oh!{t0005}\n{t0030}I-I'm{t0050} sorry!{t0060}\n{t0070}We{t0080} {t0090}have to hurry{t0100}…{t0130}"
+    ],
+    [
+     2060,
+     "86325c2246dc3f0c162c453d6b3e9e4ffe2110774824aa207c6bcfa759a099b6",
+     "Probably…\n…Oh!\nThe ceremony's starting!"
+    ],
+    [
+     2108,
+     "3eb71900a2fa400bcc4176b71c8bf9f8e422c34f6998f45a385cc2465e38e8d5",
+     "{t0000}Yeah{t0010}, {t0070}I'm sure of it{t0090}…{t0120}"
+    ],
+    [
+     2160,
+     "5790b343f6e4e7d4af297d611fbf8ffd6c497d5a78daca43d0ce6ee8400c018f",
+     "Maybe it rang because\neveryone believes in the legend?"
+    ],
+    [
+     2216,
+     "58f6ff128b9a8da16287722bf76c17b33c2aaa66367bf5b94361dbf772a9fd56",
+     "{t0000}The Legendary Bell{t0034}…\n{t0090}I heard it couldn't ring anymore{t0154}…{t0184}"
+    ],
+    [
+     2292,
+     "6c8f56f3f812bd04a8ab1a0191d4545f1b796bf6c82a79ce1347b970c1620c91",
+     "{t0000}I do{t0020}…\n{t0070}Because{t0090} {t0150}you're the one saying it{t0200}…\n{t0280}Thank you{t0300}. {t0340}I'm{t0360} {t0400}so happy{t0420}…{t0450}"
+    ],
+    [
+     2440,
+     "ce4681a2a0c28b54ec90bc88a244521f0ff1e4c42818ae274c639c905b297aa5",
+     "Will you believe me?"
+    ],
+    [
+     2464,
+     "f5a7f613d99d886c958c5bf0ee57e2cf61f8564ae7696441a91e028c781e470c",
+     "{t0000}Huh{t0012}… {t0090}No way{t0105}…{t0135}"
+    ],
+    [
+     2512,
+     "fd4639df019fbbb374fffdf6559bfbe395b87d4b7ca99ae72db20eef26d893fb",
+     "You've got it all wrong, Yae.\nI love you too.\nI have for a long time…"
+    ],
+    [
+     2592,
+     "201a2c23e368ae84c915dffd22ac63da11414efa45ced2aa33d39625e243723d",
+     "{t0000}Sorry for being so selfish{t0050}…\n{t0110}But{t0120} {t0160}I don't{t0180} want to be the old me,{t0220}\n{t0260}so today{t0290}, {t0310}no matter what{t0330}…"
+    ],
+    [
+     2756,
+     "5d0527433193eb644f01e08495e374f9417205b991c5c3bba204ccb5e22e1727",
+     "Yae…"
+    ],
+    [
+     2772,
+     "6339511e93d0934ad3dc1cd1bec9e1a2a4809018014a54a848d8d33e681bc8a5",
+     "{t0000}I{t0010} {t0080}love you.{t0115}\n{t0170}Now{t0180}, {t0220}and{t0230} {t0280}forevermore{t0320}…{t0350}"
+    ],
+    [
+     2892,
+     "d51fb12bb81f1b697aa2ac422f419cb5fde472c9a45f602cce4a270f2687c996",
+     "{t0000}But!{t0010} {t0060}But{t0070}…\n{t0130}For me{t0140}, {t0180}for me{t0190}, {t0210}there's only you!{t0240}\n{t0290}Before I knew it{t0310}, {t0350}I'd fallen for you{t0380}…\n…{t0440}I know{t0470}\n{t0490}it's a bother{t0515}, {t0530}and laughable{t0550}…\n{t0580}But{t0590}, {t0650}even so{t0660}…{t0690}"
+    ],
+    [
+     3172,
+     "eafbe1b6dae3ca93b50b4263e76e804314ed656e13cd0b2c70e20577b8d460ec",
+     "Yae!"
+    ],
+    [
+     3188,
+     "f73da9d884449d0ecc93542e6920e0a2483e6ee26781caa640b7824e70329d59",
+     "{t0000}…You really are kind.{t0040}\n{t0080}B{w2}ut{t0090} {t0130}you{t0140} {t0170}only stayed with me\nout of pity because I was all alone.{t0250}\n{t0290}To you{t0321}, {t0340}out of all your many friends,{t0387}\n{t0395}I'm just the weird one{t0450}…{t0480}"
+    ],
+    [
+     3424,
+     "df00aac73651dac11f47a438d17e943cfb882d09b8953bf21adc68541916aafb",
+     "It's the same for me too, Yae."
+    ],
+    [
+     3460,
+     "1df5c10420c37c89c1dcaf8d940e63b0dbf875bdbb8f91116465cb3cb2c3ad7e",
+     "{t0000}So{t0008} {t0060}all my happy memories here,{t0090}\n{t0135}no{t0150}, {t0190}of my whole high school life,{t0235}\n{t0270}were all with you.{t0320}"
+    ],
+    [
+     3604,
+     "f22952f54d002c63545cf4b3d62dfdb4304c08d1a22aceed6f7b6a607325189d",
+     "{t0000}It's okay, I know.{t0050}\n{t0070}All of it{t0090} {t0120}was my own fault.{t0160}\n{t0230}I trusted no one{t0280}, {t0300}so no one trusted me.{t0350}\n…{t0410}Of course they wouldn't.{t0460}\n{t0500}But{t0510} {t0550}I couldn't see that{t0586} {t0600}on my own.{t0640}\n{t0700}The one who made me realize{t0750} {t0780}was you.{t0810}\n{t0860}You{t0870} {t0910}always looked out for me,{t0970}\n{t1000}and invited me all sorts of places.{t1050}\n…{t1130}I had so much fun.{t1160}"
+    ],
+    [
+     4056,
+     "5867b35d0f11ddf5a2a45651e0683b62483039bd1bb37a6ababcbf2121d26ff4",
+     "Well…"
+    ],
+    [
+     4072,
+     "904aa438652dbbfdfcbdbbd3b250e5b1b9832e9c95254f915839a982ac8ec7ca",
+     "{t0000}…Because{t0018} {t0050}even after I transferred here,{t0098}\n{t0120}nothing had changed.{t0163}\n{t0200}I made no friends{t0240}, {t0270}and volleyball{t0300}…{t0330}"
+    ],
+    [
+     4232,
+     "58b0e970a7154805b730c7b8b8c1de11e8ba344e7e958f428d8b770162b6c66a",
+     "What?"
+    ],
+    [
+     4244,
+     "d1157732da0a1b5ef414886b608ddb5b58070ddca21e7898b320b88b6c46b631",
+     "{t0000}…To tell the truth,{t0035}\n{t0050}last year{t0070}, {t0090}I was thinking{t0130}\n{t0150}about{t0170} {t0170}dropping out.{t0203}"
+    ],
+    [
+     4360,
+     "b616b0915c7ddf401e497a5c6aec48f778316cb66517c0046c1a8ee05109f3dc",
+     "…I'm glad."
+    ],
+    [
+     4380,
+     "ea5c42c7fb4c689c90927626f0a7d52e9e032c427909c1a20b9726e2083586c8",
+     "{t0000}Thank you so much.{t0040}\n{t0090}It's{t0100} {t0130}only thanks to you{t0160}\n{t0200}that I can talk like this now{t0220}…{t0250}"
+    ],
+    [
+     4496,
+     "d95f0084b7c720c983516e05ee3b92d5a16f9fe7b95dbe133a8d7f860723d3ec",
+     "Yae…"
+    ],
+    [
+     4516,
+     "c7dac10f4d9f823b0df3021d5b10e1e0534d1389777f57794b2e70694fd752ce",
+     "{t0000}No{t0013}, {t0030}not at all{t0050}. {t0090}I{t0110} {t0140}was happy{t0160}…\n{t0230}I kept to myself{t0276} {t0300}and acted weird{t0334},\n{t0380}yet you alone were so kind to me.{t0450}"
+    ],
+    [
+     4692,
+     "9e288051975963e4de0170a0aa9c6517ea967111e721c6e69dbeac559b345958",
+     "Y-You think so…?\nSorry, was I being a pest?"
+    ],
+    [
+     4740,
+     "eb7d5ac6ba009d6f1af805694f2b56d1e0ada81a0d0f4a026f3d5b61a5da06d5",
+     "{t0000}Oh, no{t0017}… {t0070}B{w1}ut{t0089} {t0128}thank you.{t0143}\n{t0204}You{t0206} {t0250}always{t0286} {t0310}thought about{t0329}\n{t0360}my feelings like that, didn't you?{t0430}"
+    ],
+    [
+     4912,
+     "ba2468086e2da9d73971373d4418ef85e51498bb073dbe32898e20f1a19afb65",
+     "Yae,\ntake your time, there's no rush.\nI don't even mind skipping graduation."
+    ],
+    [
+     4992,
+     "961dc4ec4ea7d5a4137cebe97bb308ac072ed6f2404c58b964dc7d99d894f3b0",
+     "{t0000}Um{t0016}…\n{t0060}I'm{t0085} {t0100}not very good at talking{t0157},\n{t0190}so I'm not sure I can say this well{t0255}…"
+    ],
+    [
+     5116,
+     "7cb54ffc164c1ea702dc456c0ad5cd4832621e0f3ac42ea5e138760bfb0847dc",
+     "It does…"
+    ],
+    [
+     5136,
+     "aef1c9adad237f50d7c884df170e8d26289d775603411b12096d8129c50f758e",
+     "{t0000}The breeze{t0021}… {t0050}feels so nice{w1}{t0079}…{t0110}"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING09-1563e1c7",
+   "lba": 109220,
+   "entries": [
+    [
+     1520,
+     "9e357e6640dbb2f81a581057453504fd3e6d9fb51d1dba13195c257e411e26dd",
+     "Yeah!{t0031}"
+    ],
+    [
+     1536,
+     "60d6c23ee93fd24369c661a8ff97326a4ae28cd80816e3110608277da89f5e28",
+     "I think so.\nIf not,\nit wouldn't fit the legend."
+    ],
+    [
+     1604,
+     "5c845295bb6e2a1596819a4789a8f7437d202c7acaac070856c57099a1f7c6ca",
+     "I'm so happy.{t0053}{t0085}\nOh,{t0119} wait,{t0129}{t0179}\ndo I count as a Hibikino student?{t0254}"
+    ],
+    [
+     1696,
+     "9c36a8166eda8fc7f9ce3a0a69a047cb9bcf16dc7eb4bfdd62205180b115a0f0",
+     "Oh, the Legendary Bell.\nEven though it shouldn't ring…"
+    ],
+    [
+     1744,
+     "8432cae93c19f6416f6221d85434a8b72a2f0c0118e8155d362b20a1cde0adde",
+     "Thank you.{t0048}{w0}{t0082}\nEhehe,{t0161} how odd{t0195} of me.{t0211}{t0252}\nI'm happy,{t0313} yet I'm crying.{t0345}"
+    ],
+    [
+     1852,
+     "beb360cb9d17eaec7e5e352e771ef7badbbb5869ad9afc907a6ed8ca690341e5",
+     "I love you, Kaedeko."
+    ],
+    [
+     1876,
+     "5aaf7133a4be88d3d7938ff469c68e2a53b04ae2de7f43ecc96ad085da6e4597",
+     "Oh…{t0056}"
+    ],
+    [
+     1892,
+     "51f4b0a0f19bb0ecc68235d10f2e2645b688ceb0ce31acf08e52de96ba97b78e",
+     "Actually, I feel the same way…"
+    ],
+    [
+     1928,
+     "4a1773ac018c566a1bb1383b47a1164f1fb392d4a04a6ff2c790afb284da3640",
+     "And once we graduate{t0061}…{t0117}\nIt really felt like{t0133}…{t0194} we'd never meet{t0230}{t0264}\never again{t0294}…{w0}{t0383}\nSo{t0394}…{t0476}\nwhat I've always wanted to say,{t0525}{t0584}\nI'll{t0593}{t0619} say now{t0648}…{w1}{t0771}\nI-{t0810}I{t0873} love you!{t0912}{t0954}\nI've loved you{t0999} for so long!{t1038}"
+    ],
+    [
+     2244,
+     "8b0aee4e300e62f7d32f6fa6c5087b39cf7ec5088442ac3980195c4b24b376c0",
+     "Kaedeko…"
+    ],
+    [
+     2264,
+     "48eb15fd068f629260409d8355a0380323443c10fbe6a899c107ac28904d2a80",
+     "Even so,{t0029}{t0090}\nalways{t0104}{w0} after saying \"goodbye\",{t0149}{t0189}\nI felt so sad{t0219}…{t0288}\nThe distance between us{t0342}{t0393}\nfelt far{t0416}…{t0457} so very far{t0499}…{t0540}"
+    ],
+    [
+     2460,
+     "267a90635322c5b8746a3d2b107799a54061dccf363f0c6612179e97b64a45df",
+     "So{t0026}{t0083}\nI wanted to hear your voice so much.{t0143}{t0178}\nI ended up calling{t0206}…{t0285}\nWhen I heard your voice,{t0326}{t0364}\nI was so happy{t0403}…{t0443}"
+    ],
+    [
+     2624,
+     "85367e48afeec3f300bcb780b8ecdc0b70dabef2b0a5c321fed12bd0d0000ce1",
+     "So,{t0031}{t0085}\nwhen I met you in Hokkaido,{t0134}{t0168}\nI{t0172}{t0200} was so happy.{t0231}{t0288}\nEven if just for a moment,{t0336}{t0384}\nI got to see you{t0432}…{t0487}\nI heard your voice{t0537}…{t0580}"
+    ],
+    [
+     2836,
+     "dba96e4bb8cc91428ca3b9d9d30e50a89de19432d981a8271bb83988c04ac3f4",
+     "Even after going to Daimon High,{t0061}{t0099}\nyou were{t0123}{t0150} always on my mind.{t0185}{t0243}\nI felt lonely,{t0276}{t0321} my heart ached{t0356}…{t0380}"
+    ],
+    [
+     2984,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     2996,
+     "bc6d942eb66af285e4e3e61c7b36f6c79956e81afc74c28f40467ed2ed68c6a1",
+     "Yes,{t0045} right!{t0063}{t0097}\nS-{t0119}Sorry about the fireworks.{t0196}{t0224}\nI{t0253} cried without a word{t0306}…{t0360}\nBack then{t0386}{w0}…{t0480}\nthinking it was our last time,{t0556}{t0583}\nmy tears wouldn't stop{t0625}…{t0650}"
+    ],
+    [
+     3232,
+     "6b88d21deb50fe05ea70034fba992a37176300c98a0713dcba8b61a24136ff01",
+     "Yeah{t0034}…{w0}{t0106}\nU-{t0145}Um,{t0214} I…{t0277}\nWell{t0310}…{t0340}"
+    ],
+    [
+     3320,
+     "152b5cd4e4f9dac5892fea11ac3d34a5f1b50fd115f632024536836c7e9171d3",
+     "Is here okay?"
+    ],
+    [
+     3336,
+     "01dfbf0b9b426403d7e3c47d2de07ddc85c0a0a0b965e56d5cc1b02ef261ac69",
+     "Okay."
+    ],
+    [
+     3348,
+     "4ddb7469d4657d283999c55aaa84a61b671d39de63d6c562766f46ef225af4fb",
+     "Y-Yeah!{t0043}{t0088}\nI can't say it here, so{t0121}{t0148}\nto the courtyard{t0170}…{t0218}{w0}{t0230} okay?{t0260}"
+    ],
+    [
+     3448,
+     "fadbc5d0d897940ffcf2111dde60d5c2fa8162910ed987a226e91f1f64754fe9",
+     "What's wrong?"
+    ],
+    [
+     3464,
+     "469dac3fe1393618e79c5b78c304de59c44eb3a7aa4974734ac453c35ee33035",
+     "I-{t0039}I'm sorry!{t0065}{t0088}\nWhat am I{t0115} doing?{t0131}\n{w0}O-{t0160}Oh, right!{t0193}"
+    ],
+    [
+     3560,
+     "595ee9349e8bca85f98a1909d0a5e710be491214aa33c1b4150365fc2852e230",
+     "Kaedeko?"
+    ],
+    [
+     3664,
+     "d6a4e79b56c212bb6e83b3632ed432fc67c2aff81a7fc3d2f1c77cf669cea254",
+     "?"
+    ],
+    [
+     3672,
+     "6105094bc2d63d3d5aa3dfac0e9ff9fb9d9ea9a5f5c5c90a9b5fc16bfc91cc6c",
+     "I rushed here once it ended.{t0056}\nN-{t0091}No matter what{t0136}{w0}…{t0214}\nI must tell you something{t0260}…{t0300}"
+    ],
+    [
+     3772,
+     "813abe136fbfba8648ebef62c16cbe2ef5f3afed3e4ff2e4ef7ca947c5652a5f",
+     "Y-Yeah.\nHappy graduation\nto you too, Kaedeko!\nWait, how about your ceremony?"
+    ],
+    [
+     3844,
+     "643bb0943a3cda47caf829ccd0749b45d38889071a828120e35395d2c3e9dc3f",
+     "Ehehe,{t0053}\nhappy graduation.{t0100}"
+    ],
+    [
+     3884,
+     "51d2fb9017d0e4f86a950092f9a98996c36819313ffa41bd188855263d421b87",
+     "Kaedeko."
+    ],
+    [
+     3900,
+     "c97f9226534907c2b93a4970abefafb6ad8dc2fdcf72df2115dc2aafa465ac04",
+     "{g0}{r}…{t0020}"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING10-ba683713",
+   "lba": 109252,
+   "entries": [
+    [
+     1528,
+     "c3cc4c2133324f05f81a8504b92315f21f203fb508c7287bc76796352c593028",
+     "Huh!?"
+    ],
+    [
+     1540,
+     "ba811da4d9bf65527e7ab730e1435e32974cd0da7102b860ee096d2cde08c2bb",
+     "{t0000}Hahahahaha!{t0045}\n{t0060}Mei is the happiest girl on earth!{t0138}"
+    ],
+    [
+     1612,
+     "958c9f07eb2278edcbc6d5a572c63a403e73ea000fa6bcbdcfa24cf7677f069a",
+     "Wha-whaaat!!"
+    ],
+    [
+     1632,
+     "8b1705cbc4c02fb45f6e5f6978ea28bf547551f3945f53ace9e158764cf2f7db",
+     "{t0000}Now, let's go.{t0025}\n{t0040}Now you'll get full training\nto be Mei's husband!{t0170}"
+    ],
+    [
+     1736,
+     "8ee4eb4af9ac312f7368248762fda904ff9494f2d8f43da3be978b179bc726a6",
+     "Huh??"
+    ],
+    [
+     1748,
+     "b7901e7afd5e51317d61ce8b266034c79142edae3352b1fe5112aea36bb45a4e",
+     "{t0000}The 2nd button is a given,{t0056}\n{t0070}for all of you is Mei's now!{t0153}"
+    ],
+    [
+     1832,
+     "ea0f25b7a62360d462152255f7a38e3f4d5059ca5750ac3b31f5fbe5ee57c099",
+     "Huh!?"
+    ],
+    [
+     1848,
+     "6237aa8ac8c51a9551ba904fe73f963f7aaeb16395a511851958cd03d60ce43c",
+     "{t0000}Mei doesn't want it.{t0025}"
+    ],
+    [
+     1876,
+     "63f235b2d156bf7c0fa83b348820ae146d349637603e775cd0ebf09d1740c194",
+     "Uh, well,\nthere's a custom where a girl gets\nthe 2nd button from the uniform of\nthe upperclassman she likes."
+    ],
+    [
+     1972,
+     "9870d10b27944e522366134845a3cc1fbe9f3249cd56b93d17edf6b127bad84e",
+     "{t0000}What's a button{t0049} good for?{t0070}"
+    ],
+    [
+     2016,
+     "587f2d8d73f0e3e03068725e62585ca7b2a68750be7a280a5b444d1765982859",
+     "…Oh, right!\nWant a button from my uniform?"
+    ],
+    [
+     2056,
+     "91c8155a80e173056c0f795c2fa47bcea7a3ef54d6c0e64275449315d5fe3041",
+     "{t0000}Mei does{t0036}…{t0060}"
+    ],
+    [
+     2092,
+     "da846d33cfddf2b42678b70e3326ac930df50f147171a7ca5da8f5d78e3f5174",
+     "Do you believe now?"
+    ],
+    [
+     2108,
+     "e49bfa6c19ce97f8f85ea561dc7d2293f6fe2bac782975e9d01fbbd5737af4b3",
+     "{t0000}Until now,{t0050}\n{t0075}Mei never believed in miracles.{t0147}\n{t0190}But{t0205}…{t0230}"
+    ],
+    [
+     2204,
+     "68de40776cd39b5f4478a3e40441891a7efdc478938abdf52bdf52cf7c69d035",
+     "The Legendary Bell…"
+    ],
+    [
+     2224,
+     "aa11bbb9bbddc2f7966da2b2d40f62025762fcd212e03b4475792e72f0a87d63",
+     "{t0000}…Mei is so happy.{t0060}"
+    ],
+    [
+     2256,
+     "8ed0046a3dce91b6ed94b8724be96e820751ed61bcee91d5d0425e2dab7e121b",
+     "Yeah, I do.\nEven your selfish side…\nI love you, Ijuin."
+    ],
+    [
+     2332,
+     "a4e53a0044b807745b0d103706022dbacc8fd160096292515f2b93288963a98c",
+     "{t0000}R-Really!?{t0035}\n{t0102}You love selfish little Mei!?{t0173}"
+    ],
+    [
+     2412,
+     "61deb13b1d089db52d83ab238973f0e5392a48d0c628c3f897a8290491fae07e",
+     "I…\nI love you too, Ijuin."
+    ],
+    [
+     2584,
+     "41fa91dd7af96b2b0550866e59d8cc9e203ae26c64b4cada1a9b2e1b8269397d",
+     "!!"
+    ],
+    [
+     2592,
+     "9ff18f211a60d8686f4444015a4226bd329e7150ad03b113b8109a9b3554b089",
+     "{t0000}Listen up!{t0020}\n{t0070}Mei'll only say it once.{t0123}\n{t0200}M-{w2}Mei… to you{t0237}…\nN-{t0293}Not 'you'!{t0327}\n{t0375}M-{t0350}{t0365}Mei{t0396}…\n{t0418}l-{t0469}loves{t0475}…{t0500} you.{t0540}"
+    ],
+    [
+     2796,
+     "8e50c341748b84db684d1f3dada9ea5a75905214ea3619008b63d52de8468857",
+     "…A-A girl's heart??"
+    ],
+    [
+     2816,
+     "83227ef6a4a726c01f2b4dfd737cb96434411dd168abd2075593f64065bba77d",
+     "{t0000}You haven't{t0039} grown a bit!{t0092}\n{t0110}You break promises!{t0156}\n{t0170}You don't get a girl's heart!{t0230}"
+    ],
+    [
+     2928,
+     "da73762b2e42cc6a2b176b8259b575804851f13295fde14f1ca94576d16822e8",
+     "{t0000}J-{t0050}Just{w3} how{t0085}\n{t0114}dense can you be!?{t0163}"
+    ],
+    [
+     2992,
+     "97a2ac69a919a217cd304ad3b30d7ef208937ed4bdbb57fc15abfa8eaf9de782",
+     "Because…\nyou seemed off, Ijuin."
+    ],
+    [
+     3036,
+     "91b94d519e1990f29ae416d4abb7d000a644ef8d61fab5b5fbc5930f25469117",
+     "{t0000}{w1}W-{t0030}What do you want!?{t0060}\n{t0090}{w2}Why are you following Mei!?{t0130}"
+    ],
+    [
+     3112,
+     "f101d73365b640fcc14d0e1cd0947c84b14115e26050ba68fefc49a2ed987fc3",
+     "Pant, pant…\nIjuin…"
+    ],
+    [
+     3152,
+     "94145e6b33474efa3c43af7b9dab6511ffac013997e263c85d8cdd0541ec9185",
+     "W-\nWait up!"
+    ],
+    [
+     3188,
+     "42c665f60fa62b8f036174f4083bcd48f9fb21d73dbf5dd1ae0acd1a7bffe2e9",
+     "{t0000}You can just{t0031}…\n{t0110}You can just hurry up{t0146}\n{t0170}and get out of Mei's sight{t0230}!!{t0250}"
+    ],
+    [
+     3388,
+     "698bceb8b2cde22b3e18c7997b79111a01188443db7d58daa8772fe9dfeca06c",
+     "Huh?"
+    ],
+    [
+     3396,
+     "6d9f24ad8238d5be25da1930c1955fc95a0d724395e8a7174c235b17330dd6a9",
+     "{t0000}Why didn't you flunk a year!?{t0055}"
+    ],
+    [
+     3436,
+     "c706ecf1efc1f56e768dff4c34df371ed93f5ec319f4dc7a2230d3e5324ba443",
+     "Huh?)"
+    ],
+    [
+     3448,
+     "97a651c3cfa1f07eded9ad33a1101d8d41f75a59fe8569d2c69be3f0f4cb976f",
+     "L-Left behind…?"
+    ],
+    [
+     3472,
+     "02c51e765a2b4f489dff07344925d937ba0d21759fd5f0823b59293c26100c8b",
+     "{t0000}Must be nice for you!{t0038}\n{t0050}Just graduating on your own{t0114}…\n{w1}{t0130}Who cares who gets left behind!{t0222}"
+    ],
+    [
+     3592,
+     "58b0e970a7154805b730c7b8b8c1de11e8ba344e7e958f428d8b770162b6c66a",
+     "Huh?"
+    ],
+    [
+     3604,
+     "7bb36532ddc4c0fb31a3c6804a52105cb09a8a017b77529c5c80081b1f4ce84b",
+     "{t0000}Mei{t0010}…\n{t0072}What is Mei to do now{t0144}…{t0180}"
+    ],
+    [
+     3672,
+     "d1f36b7d5c6fe550cdc33f0492bb8f1726a2a554909a56ceb692c494a12642be",
+     "Huh?"
+    ],
+    [
+     3684,
+     "d9592b5df702c5c577b0c3faa609b696f519304ac61e4c7c1844b1ed67737463",
+     "{t0000}…You look happy.{t0036}"
+    ],
+    [
+     3720,
+     "a6ba041c45be89aa01074719b6a3ea25da52aa6ab99cfc5cae61d584c6b0f780",
+     "Huh?\nTh-Thanks."
+    ],
+    [
+     3748,
+     "3d907ad39db7c6bf83dbbe28834fda57f16c2b2039ca5fef491a905f6ac71faf",
+     "{t0000}{s0}{r}{g0}{r}…{w0}{s1}{w1}{r}{t0000}Um.{t0015}\n{t0070}C-{t0119}Congratulations on graduating{t0198}."
+    ],
+    [
+     3836,
+     "f106c7b994e0c413a0c12532ce041460f37ae17730f0589951f94185152c789f",
+     "Oh, Ijuin.\nWhat's wrong?"
+    ],
+    [
+     3872,
+     "5ce2b55776111223dbbe39e2a50403d66aee6ceffa9c16b4ec62a256d07cc5a2",
+     "{t0000}…"
+    ],
+    [
+     3888,
+     "9cd2465a4ce9a1a956669c517edc777b49ad58cab0227c440c4fa4a91e3e2350",
+     "I really graduated.\nTime to say goodbye to this room.){t0120}"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING11-e2da81aa",
+   "lba": 109285,
+   "entries": [
+    [
+     1648,
+     "a8fd86d23e2ad8a21912cf51de4a6ff256c07739ed98f9c7e0cd3ef55152f106",
+     "Yeah!"
+    ],
+    [
+     1660,
+     "71f3d37a97b05499192ca2a3a9d152840b298c180656066f1dbe8232f5f39a31",
+     "{t0000}Yep.{t0010}\n{t0030}While pretending to be my sister,{t0070}\n{t0080}I couldn't tell you about the real me!{t0140}\n{t0160}So we'll take our time from now on!{t0205}"
+    ],
+    [
+     1784,
+     "645a9c90e39a580720c0d1280e232610864c1fae3da7b19d8e4aac848a2ce050",
+     "Lost time?\nMake up for it?"
+    ],
+    [
+     1812,
+     "3c6edae172466f75f65934c18b903eecb46a442af974359a7db34e50734e3c78",
+     "{t0000}Hehe,{t0020}{t0060}that's fine.{t0080}\n{t0115}{w5}Come on,{t0125}\n{t0150}let's make up for lost time!{t0200}"
+    ],
+    [
+     1912,
+     "5f832d8aa19617cff304f6e41838060126af74dd37a641f5240530a59ffb662b",
+     "S-Sorry…"
+    ],
+    [
+     1932,
+     "fe3cfaad5aa7e31cd0b2ad612b602b4943065cc6ef0c9552314b2090f5739fc4",
+     "{t0000}Hey,{t0020}{t0030}you're supposed to deny it!{t0060}"
+    ],
+    [
+     1976,
+     "c85cdfda9a14283043e2de3b9a1404b82d3dd712711392e18ee40f6b395adb04",
+     "Yeah, you are."
+    ],
+    [
+     1992,
+     "7a777bbbd249a298715788a49e750d5201f20a7fb0f84dfe1e4f16103b980410",
+     "{t0000}Aha,{t0006}\n{t0030}I really{t0050}{t0065} am{t0080}{t0090} sneaky, huh?{t0105}"
+    ],
+    [
+     2072,
+     "36c432d0b84e75ecf414cfeb2a833a9ab4c009010d25e33c7406ae1d23325abf",
+     "Yeah, really."
+    ],
+    [
+     2096,
+     "a7d339c088679b20095d4dcbe38e1b48d92c71ecc71fbf9fa4401d9e5c9a93d8",
+     "{t0000}Huh?{t0005}…{t0090}Really!?{t0100}"
+    ],
+    [
+     2140,
+     "480b5207357cf59ad4d164de323bd2e7d6f4a18173739a4b9112fe90e83a0ec5",
+     "Shirayuki.\nNo, Maho.\nI love you too, Maho."
+    ],
+    [
+     2204,
+     "ffcc97b424d3e1a399b4a42adf90e01de2fbf64cab08bea4f7315a4c5d750402",
+     "{t0000}Ahaha{t0020}…\n{t0060}I knew it wouldn't work.{t0100}\n{t0115}Not for a sneaky girl like me{t0180}…{t0210}"
+    ],
+    [
+     2312,
+     "b982af19bdff9feff0c9b968188bac7c548e6ccd13e3c479f75961f9270c20a8",
+     "…I{t0025}{t0060} love you.{t0074}"
+    ],
+    [
+     2360,
+     "c83ef18bff8ffb0ff1970311e2429881ec93c5906b74fe4ca6b7e60d46cbd0e5",
+     "Y-Yeah.\nOn graduation day,\nunder the big tree by the schoolyard,\na couple born from a girl's confession\nwill be happy forever…"
+    ],
+    [
+     2484,
+     "763d977c1fe52843cd44266ffc89c7cf4386d11fb76d8cbc2c22b3d978336141",
+     "{t0000}Wait.{t0010}\n{t0050}…{t0090}Do you know{t0130}{t0150} Kirameki High's legend?{t0170}"
+    ],
+    [
+     2568,
+     "349d24eae4e68576b73d0ace35f6e5e804106baad3c37f66ca266134ff1ef4fc",
+     "S-Shirayuki…\nDoes that mean…?"
+    ],
+    [
+     2608,
+     "b9fba1dbeb398e1326f82060919f192719c1047c75ab7bee293f90d2de0e2230",
+     "{t0000}Because,{t0020}{w4}\n{t0050}if{t0060}\n{t0090}I'd been at Hibikino from the start,{t0160}\n{t0185}I might never have met you.{t0250}"
+    ],
+    [
+     2744,
+     "da5a548c6f17d223262319e522205f4ad4af8c049550212deb73e2df65bad5c9",
+     "Why?"
+    ],
+    [
+     2760,
+     "4e335cd8b6f041f3893c06572b5cbd0d42624fd93de66dc50a3619fc5a782bfa",
+     "{t0000}Yeah{t0010}… {t0045}Yeah{t0055}…\n{t0115}It wasn't like that at all.{t0180}\n{t0230}I was so happy back then.{t0280}\n{t0330}And,{t0340}\n{t0375}for the first time,{t0450}\n{t0455}I was glad I went to Kirameki High.{t0490}"
+    ],
+    [
+     2968,
+     "500f1c444a5c8512bf0c6575fcd68c0fe1ed7b957bfcffa33dcd62459754cf45",
+     "I'd never…"
+    ],
+    [
+     2984,
+     "7aac99d5095260b020b023efc9fc0e41f04485bb89a3735f8c72ff8da1f824f8",
+     "{t0000}If I could have,{t0030}\n{t0045}I'd have traded places for real.{t0110}\n{t0140}I envied Hibikino High.{t0190}\n{t0210}I even thought about transferring.{t0270}\n{t0305}But,{t0320}{t0355} I thought if you{t0380}\n{t0390}found out we were switching places,{t0460}\n{t0495}you'd{t0510}{t0540} end up hating me{t0590}…{t0620}"
+    ],
+    [
+     3300,
+     "49101e58441aa5d93297fdd49a45607770cbadca71033d3f5bbb763ce185f803",
+     "??"
+    ],
+    [
+     3308,
+     "7eac014128204910f06074111502de6150b4fc720ba6ba1043d7fa9a39a0207a",
+     "{t0000}Because{t0016}{w3}…\n{t0065}she got to be close to you{t0105}…{t0130}"
+    ],
+    [
+     3376,
+     "698bceb8b2cde22b3e18c7997b79111a01188443db7d58daa8772fe9dfeca06c",
+     "Huh?"
+    ],
+    [
+     3384,
+     "23dfcffba1b45bbcf342368061bba17594326b98a90882a428f770ee33ee64ac",
+     "{t0000}To me,{t0025}\n{t0030}it was just like a fun fad.{t0080}\n{t0100}{w2}But{t0120}…\n{t0190}little by little, that changed.{t0250}\n{t0290}I started{t0320}…\n{t0360}getting jealous of my sister{t0400}…{t0430}"
+    ],
+    [
+     3584,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     3596,
+     "168dc8c47877931202c943335e59def09ab1a18704fef9ca23e6a05ade961f0c",
+     "{t0000}Yeah,{t0011}{t0045} um.{t0064}\n{t0105}There's something I really\n{t0150}wanted to tell you before graduation.{t0190}\n{t0230}{w1}You know{t0250}{t0265} how my sister and I{t0290}…\n{t0310}used to switch places?{t0340}\n{t0375}Well,{t0390}{t0405} how do I put it{t0430}…\n{t0490}At first, switching was just fun.{t0570}"
+    ],
+    [
+     3880,
+     "f15ba6cb4a830f4ca8cd0bcd8f91c40d83888c483c73905aecb9a92a32410f8b",
+     "Yeah, a little.\nSo, what did you need?"
+    ],
+    [
+     3924,
+     "f22257ba94849432b742066d81f630a9866aea6bc19bb99eb9eed8ef7b45847b",
+     "{t0000}You came.{t0030}\n{t0080}Sorry for calling you{t0110} out here.{t0130}\n{t0160}I surprised you, right?{t0201}"
+    ],
+    [
+     4036,
+     "9ac0533460241053fe9f04f52810f4a752954baa7c028a7b4628c88ad4f5cb9e",
+     "Oh, Shirayuki…"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING12-f8003740",
+   "lba": 109317,
+   "entries": [
+    [
+     1424,
+     "c7791744249a8a48805ef97932df87c05c21df528dbbb0d9e8107bb4801f8db3",
+     "{t0000}All right,{t0025}\n{t0030}{w1}let's{t0045}{t0053} get going,{t0070}\n{t0080}{w2}everyone!{t0095}"
+    ],
+    [
+     1512,
+     "d7dc2c584dab1c79c1051244bd1990da52c55f4f5fffd94bd0097c76a51bd1ca",
+     "Of course!"
+    ],
+    [
+     1528,
+     "5381912e5f251f97208a2e5228c031ff186377b52748e9f0474b3a3a56c3130c",
+     "{t0000}Oh, Daisy{t0067}…\n{t0110}{w2}Well then{t0125}…{t0180}\n{s0}{w3}{s1}{w4}{r}{t0035}{r}will you{t0035}{t0045} come with us?{t0079}"
+    ],
+    [
+     1656,
+     "afe800126ca9d414d48fcf78b686ee619c8c08bc648c19382549cbfc688e8fb2",
+     "Daisy says{w1} it's okay."
+    ],
+    [
+     1692,
+     "399221da17e3d144d1d9e475b6d6d014d940b78e2fb76215ebe6264489d0a53c",
+     "Eek,{t0020}{t0025} eek!{t0045}"
+    ],
+    [
+     1728,
+     "7625e420eb121d6e76c8f5c9b4ff1087f2482fdf6928e770cd05934d664c9f0d",
+     "{t0000}Oh,{t0005}{t0015} Daisy!{t0035}"
+    ],
+    [
+     1768,
+     "33f2a0907ce26123eea27bf0a749e339a7f7f671b9def546e2fcac9136a09ee4",
+     "Ook-eek!{t0025}"
+    ],
+    [
+     1792,
+     "b1997cac80fa7a3462084bdce4e0d6e1a44d49ed1ef7d84e0bc5bf0f8b88a722",
+     "{t0000}That makes me happy, but{t0045}…{t0060}\n{t0065}Still{t0085}…{t0115}"
+    ],
+    [
+     1860,
+     "c0fada39606a9fdfb7f8020d4086698f5f01186ad7b95d9adb8bef44af08813b",
+     "I don't know what I can do…\nBut I want to help give\neveryone dreams and hope too."
+    ],
+    [
+     1952,
+     "9dddd5bdaf5ce7c7435a898693b328d3b0965667f298950a1093364b8a3f1117",
+     "{t0000}Huh?{t0005}"
+    ],
+    [
+     1972,
+     "ba75c2e6ef0d36d05af45b26bd00048fd428df8e33ee3187621212044784cc5a",
+     "Sumire…\nCould you…\ntake me along with you too?"
+    ],
+    [
+     2044,
+     "a20597299905fa4a2595624ceb6130bebed2a28e1e08c01da64fe56066e73700",
+     "{t0000}The Legendary{t0015}{t0028} Bell{t0045}…{t0075}"
+    ],
+    [
+     2088,
+     "23a42fb5f55fde63339c1da8beffe7d7c460a46ab3df8215ebed27d072644a01",
+     "Oh, that bell…\nCould it be…"
+    ],
+    [
+     2128,
+     "a06d0ea8301de226804f2964f2647097bcbf11b68a205aebbcdec64aa9e70382",
+     "{t0000}Thank you{t0020}…{t0050}"
+    ],
+    [
+     2164,
+     "031088fa07f78848939c70912aa6ad487d8a89f2d1db4a534f3a23a46b9634dd",
+     "And not just your trapeze.\n{w1}You always try your hardest, Sumire,\nand I love that about you!"
+    ],
+    [
+     2248,
+     "fa8367592db32535c91786c786ffb0357f838366b9a2b5761b7496121571e185",
+     "{t0000}Huh{t0002}…?{t0030}"
+    ],
+    [
+     2280,
+     "29c7bdb099699f93d776e5ee0b2156da4360f2cbdde4276de4d2d6b50b98df9f",
+     "W-Wait a second!\nI…\nI love you too, Sumire."
+    ],
+    [
+     2348,
+     "a0f25e2b09875b0cbdf650c7481a1a84c47f02a7505bcde3e7e4b4700ada00cd",
+     "{t0000}…I'm sorry.{t0020}\n{t0040}Hearing this must{t0075}{t0080} trouble you.{t0120}\n{t0150}{w1}Well then,{t0165}{t0190} we'll be going{t0225}…{t0255}"
+    ],
+    [
+     2488,
+     "14b278f235b4c254576e5306b16f858194790f27f3f4df449bf77ee58a0f7430",
+     "Sumire…"
+    ],
+    [
+     2512,
+     "348003b3417b7e0b51a3c806e5c5959ea48e84263f11c4937849744d5b4a5b71",
+     "{t0000}I{t0015}…{t0063} I{t0080}…\n{w1}{t0140}I love you.{t0170}\n{t0208}You told me{t0250}…\n{t0260}you loved my trapeze act,{t0305}\n{t0332}and I love you.{t0360}"
+    ],
+    [
+     2676,
+     "741cf1b1f8f6faf250be031c30a0972e5d9e5f70ff85883e6e3752c78b2a3dd4",
+     "{t0000}We're going{t0015}{t0033} to keep traveling.{t0065}\n{t0081}In all kinds of towns{t0115}{t0129} and places{t0160}…\n{t0174}we're going to keep doing the circus.{t0230}\n{t0250}{w1}…{t0269}I don't know{t0300}\n{t0314}when we can come to Hibikino again.{t0370}\n{t0391}So{t0410}{t0430} I really wanted to see you{t0470}\n{t0490}and say a proper goodbye{t0540}…{t0570}"
+    ],
+    [
+     2996,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     3008,
+     "29fe81b567c052dab31229fb73a97a564e2eae676218d0ace9bc7801ed095ecc",
+     "{t0000}You{t0015}{t0025} taught me that.{t0060}\n{t0085}That a circus{t0110}{t0115} gives\ndreams and hope to everyone.{t0210}\n{t0250}{w1}We don't{t0260}…\n{t0290}have a big tent{t0325}{t0330} or a stage anymore{t0370}…\n{t0390}{w2}But{t0400}{t0415} we can still show\neveryone our acts.{w3}{t0510}\n{t0530}So{t0550}…\n{t0560}I think we can still bring\ndreams and hope to people!{t0645}"
+    ],
+    [
+     3360,
+     "8f35c2f9087d96519758cbba442d65a6209836839e0a06aaf409fc7c73e82e28",
+     "…Sumire."
+    ],
+    [
+     3384,
+     "85ec42dc3187bd9abb5e5558c01944045c43016c87708a82ff67b16668bd5fdd",
+     "{t0000}We're still doing the circus.{t0040}\n{t0060}And{t0070}…\n{t0090}we're going to keep doing it forever!{t0165}"
+    ],
+    [
+     3496,
+     "58b0e970a7154805b730c7b8b8c1de11e8ba344e7e958f428d8b770162b6c66a",
+     "Huh?"
+    ],
+    [
+     3508,
+     "744d6ea1ec8dbd2bafea41af4dd29cfcd1d1939bec04d9f8dbe383547a679706",
+     "{t0000}No!{t0010}\n{t0020}We{t0035}{t0050} haven't quit the circus!{t0085}"
+    ],
+    [
+     3584,
+     "4d4b11df87c8c8cf767737dc0899f4ec684be3f7cf1942929adaee4f1f922726",
+     "I see…\nSo you quit the circus…"
+    ],
+    [
+     3628,
+     "4b2f2249d49cbfa9391caeaa0918181e139e6a1a429b3856d598b421cb41648d",
+     "{t0000}…I'm sorry.{t0020}\n{t0050}Everyone else quit,{t0100}\n{t0120}so we're the only ones left{t0180}…{t0210}"
+    ],
+    [
+     3744,
+     "def813738caeb9c8df6ceac38119a9308c2d98328d03645bc78c0ec60d4d7e27",
+     "Sumire.\nYou didn't come this year…\nso I was worried about you."
+    ],
+    [
+     3812,
+     "3b56639df911727f3031e9d932564f762c0d64369e54c328a091deb9f94f1d68",
+     "{t0000}{s0}{r}{g0}{r}."
+    ],
+    [
+     3832,
+     "04f3236ea335747bbf158c66cd81c6ed7f560842ae9760d61adac5fc2bcc76f5",
+     "Okay, I'm coming!"
+    ],
+    [
+     3856,
+     "d258603b111735406dce23c12c0f4dae34b4c6404586d584d56ebe934d86f9f5",
+     "Eek.{t0015}"
+    ],
+    [
+     3876,
+     "eccaa965fceebcfdb72a3f2c4bc466689621b99f90891edf343934df7b2ca47f",
+     "You want me to follow you?"
+    ],
+    [
+     3900,
+     "556d315e092ca42a5d2ce8060ea1375f6a3c44f06a9fd1fe4d3a89bede51e4e5",
+     "Eek-eek-eek.{t0040}"
+    ],
+    [
+     3928,
+     "fe6923bf0af405982a9d6af55260f0df8dcee37285333e031d2613c33725d3fa",
+     "Daisy!\nWhere's Sumire?\nIs Sumire here?"
+    ],
+    [
+     3988,
+     "20c52ea4754a1182c681a0846961868dfc8229849953ae4d52710f3cbd3dbe4b",
+     "Eek-eek!{t0010}"
+    ],
+    [
+     4012,
+     "ea7b46858b52d9a3b8cb22cb9a2bdf4d47160a17a765fef3ffb14eca8a318c6e",
+     "Man, the ceremony's over. It's really\ntime to say goodbye to this school…)"
+    ]
+   ]
+  },
+  {
+   "key": "G_ENDING13-fecd3f23",
+   "lba": 109349,
+   "entries": [
+    [
+     1508,
+     "eb08c81a7bc0e2cb03d000d5342169c4518e1071a5c8bc5a3a8aab0f089e7bc0",
+     "All right,{t0020}{w0}\nlet's roll!{t0069}"
+    ],
+    [
+     1548,
+     "9cc44eb3939a01bd1897278c637a10d33dc7a4ffb77a5cf09389b0766a59089f",
+     "O-Okay…"
+    ],
+    [
+     1568,
+     "0d6795679dbba2343e77270cc1469ebf95c2802dc2183883cc6a60b136a3136f",
+     "Don't worry, it'll be fine.{t0089}\nThere's work wherever we go.{t0138}{t0171}\nMy darling needs to see the world{t0219}\nand become a big man.{t0278}\nRight!{t0292}"
+    ],
+    [
+     1712,
+     "b4595644fc4c2fab3ed6201a460a03681aac25e6411b0348ba713cf8c5db5bc4",
+     "Who knows…?"
+    ],
+    [
+     1732,
+     "bbdc7fd58c9e2d229371506ced52f219611fd9e326a6aa3cdb304cce0d83ca6c",
+     "Who knows?{t0045}"
+    ],
+    [
+     1748,
+     "660bc4ef9091f0fee85e157a9a3281a2b079afd15a6ad0a35ae4de3517a4b9e5",
+     "A trip… Where to?"
+    ],
+    [
+     1772,
+     "5d0eb6ac7fbae3e1ec38d61f98b18e1532a9a39e442ec60d7b6720f222a92992",
+     "We're going on a trip.{t0050}"
+    ],
+    [
+     1796,
+     "4e60cd6e864eaef07bf7a468918723a965c7b719bc1714ca31444f15953227b9",
+     "Huh?\nGet ready… for what?"
+    ],
+    [
+     1828,
+     "4661eb694c84782c3e9ea4f33d6cf69996d5d0cd9ebb89cdf4875de85725e903",
+     "All righty,{t0065}\nnow that the confession's done…{t0149}\nGo get ready, darling.{t0191}"
+    ],
+    [
+     1908,
+     "75351e1aa85215a4e8d13c459d39b62c16274005ee0cebf187129bec16fe10d7",
+     "Huh…?"
+    ],
+    [
+     1924,
+     "bd27d0d78a566ffd9ff1c092e63ce13b870d4fdb43faf5aef881fd2aab15d33c",
+     "Oh?{t0043}\nDidn't I tell you?{t0091}\nCall it a blunder of youth{t0198}\nAnyway,{t0242}\nI just whipped up a quick fix for it.{t0312}"
+    ],
+    [
+     2076,
+     "c72f959fd8f29a51404195d5e8464ec68246d43f1bc6da621a074fc1df042c2f",
+     "Whaaat!\nR-Really?"
+    ],
+    [
+     2112,
+     "9ed6d0321a838d70370323eeda8854740b0d42f2a37f936af1a5d4daaaec9323",
+     "'Cause{t0061}\nI'm the one who broke that bell.{t0115}"
+    ],
+    [
+     2164,
+     "037117990f56db4ee28830847d24ee9c306ef976ef9a336187544caf33fa459a",
+     "I-I'm happy, sure, but…\nHow can you ring it, Maeka?"
+    ],
+    [
+     2224,
+     "30a886ee629b39b6845503b4689ee0101cfde2904bdff613505098781d62d480",
+     "Yep,{t0046} the Legendary Bell.{t0108}\nHappy now?{t0179}\nNow our love is eternal{t0262}"
+    ],
+    [
+     2316,
+     "23a42fb5f55fde63339c1da8beffe7d7c460a46ab3df8215ebed27d072644a01",
+     "Oh, that bell…\nCould it be…"
+    ],
+    [
+     2356,
+     "73590e95e6039774435522b18b240d45304ffd064c8e923be7c1523973545137",
+     "{w0}Hold it right there, kiddo!{t0078}\n{w2}Don't celebrate{w1} just yet.{t0128}\nListen to this!{w3}{t0160}"
+    ],
+    [
+     2448,
+     "84883e8948c061fc79d2ff0fa8c8bb172c9829252101175faa911b52f48e3afd",
+     "Y-Y-Yes…!"
+    ],
+    [
+     2472,
+     "f2319001e45ca4046ff38d60acdb9d831e4852444bb461383de3b5fc543ba086",
+     "Dead serious,{w0}{t0050} super serious!{t0082}"
+    ],
+    [
+     2512,
+     "90acfcf26352b625da69bace9d1bfaed29a311f6ecdf90e89ed812532e98237e",
+     "…Are you serious?"
+    ],
+    [
+     2532,
+     "850537258e667bb2b190e5bb6b03d607560d3d3680e1817ba5e2dd41de70b671",
+     "So suspicious for a kid.{t0068}{w0}{t0094}{w1}\nI hate two things, lies and moray eels.{t0161}"
+    ],
+    [
+     2608,
+     "06d66d667499090389057d927ee147dd584f83fb92937eb88ab9e25edb9f234e",
+     "…No way"
+    ],
+    [
+     2624,
+     "7e71e612edfb06012bc85f85ce1cd4dbbd453b4bf7cc88247a9546577e700340",
+     "Isn't it obvious?{t0063}\nIt's 'cause I like you.{t0133}"
+    ],
+    [
+     2688,
+     "81792103181d5230e0b610e1e8b3fb5fe55a4d96daa1de041cf61019723b8e6a",
+     "No, no,{w0} not at all!\nBut why?"
+    ],
+    [
+     2736,
+     "4a67f0cd5c8976a3c7f304f2e71ee3dd80db729ada6e6f31e7f3ea76e0d08564",
+     "What,{t0046} got a problem with that?!{t0068}"
+    ],
+    [
+     2768,
+     "755b7ccc223b0fba5b87c37ed02df015894bf28e2bef50892a5c897e953b39ba",
+     "…{w0}Huh?"
+    ],
+    [
+     2784,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     2796,
+     "7c61a4cf8d8ec174c1df7839240d1a74a42c1527d0e4fdd3c5b57e25234d0d85",
+     "…"
+    ],
+    [
+     2808,
+     "8d3548f24c3ea6d61a9f83e29222898cb4976de995eec50060e58d9a9a850523",
+     "I'll go out with you, kiddo!{t0077}"
+    ],
+    [
+     2848,
+     "698bceb8b2cde22b3e18c7997b79111a01188443db7d58daa8772fe9dfeca06c",
+     "Huh?"
+    ],
+    [
+     2856,
+     "c2529baebf5f2ba3bd862af4fa0cabc5e6eebe4801804d24297b001d4df953bc",
+     "There, there,{t0050} it's okay.{t0085}\nDon't sulk now.{t0142}\nEspecially when I came all this way{t0195}\nto cheer you up.{t0226}"
+    ],
+    [
+     2980,
+     "7e760b56cd543ddb3d09b867139860e7d75d6c8832e43a9b6712b8896b3aa7de",
+     "Ugh…"
+    ],
+    [
+     2992,
+     "171874d1e18a1bb7a4dfd993337e3b9af07ee43fcc686ab026b915990800bb9a",
+     "Bullseye, huh?{t0050}\nRough break{t0100}"
+    ],
+    [
+     3032,
+     "d85df04a1aef9c22482ec060e587fe54a8d4eea3fb0287776da3937145d5f27e",
+     "Urk…"
+    ],
+    [
+     3044,
+     "fb8de44a38837c3efe0dc2d783633a8d0bf8d744805dc731f0a557bfc103628e",
+     "Why the long face?{t0090}\nMoping around 'cause nobody{t0141}\nconfessed to you, I bet?{t0191}"
+    ],
+    [
+     3136,
+     "c9e8bc23f8173c02899f48e62ae6d69d8a6e3434f95e4734233952540ce5cd61",
+     "M-Maeka…"
+    ],
+    [
+     3160,
+     "5a39238f5369be303eb477743aaee6c98829028060ba80116390caa45cef101b",
+     "Heya,{t0021} kiddo!{t0053}"
+    ],
+    [
+     3188,
+     "d1f36b7d5c6fe550cdc33f0492bb8f1726a2a554909a56ceb692c494a12642be",
+     "Huh?"
+    ]
+   ]
+  }
+ ],
+ "ui": {
+  "ui-9554764f7a": "Mei",
+  "ui-a19c3c3191": "Kaedeko",
+  "ui-3f09ede8c8": "Kaori",
+  "ui-17c5db6f8e": "Homura",
+  "ui-dbfb787ab4": "Miho",
+  "ui-a1bbaf201a": "Akane",
+  "ui-4985a4e566": "Miyuki",
+  "ui-2a229369d7": "Kotoko",
+  "ui-5ae567c880": "Hikari",
+  "ui-147061aa7b": "Kasumi",
+  "ui-e2f834fc74": "Ijuin",
+  "ui-6dc134efdb": "Sakura",
+  "ui-ea9c06ae50": "Yae",
+  "ui-9b2c1b5368": "Akai",
+  "ui-30822d593e": "Shirayuki",
+  "ui-c2636227d2": "Ichimonji",
+  "ui-a1f9477772": "Kotobuki",
+  "ui-ed256cc3da": "Minazuki",
+  "ui-a337850da5": "Hinomoto",
+  "ui-9d76f6b3de": "Asou",
+  "ui-a359655bb3": "Lady Mei",
+  "ui-581e5a690b": "Manager",
+  "ui-c6a6286574": "Prez",
+  "ui-d85368d64a": "Mihopyon",
+  "ui-18cbfdd971": "Akachin",
+  "ui-7e7d6e1f4a": "Yukkii",
+  "ui-0d0fd2531a": "{none}",
+  "ui-32e5c1f648": "{none}",
+  "ui-440f0bbb51": "Muscle：",
+  "ui-0ddca56f27": "Blaze ：",
+  "ui-75d3565f13": "Gale  ：",
+  "ui-2e6e7f78b4": "Boss  ：",
+  "ui-52ee5b665b": "？？？：",
+  "ui-8f77c573a3": "Daisy ：",
+  "ui-2feba71f90": "Maeka ：",
+  "ui-44f7cf4c26": "Sumire：",
+  "ui-d6640d2df8": "Mei   ：",
+  "ui-396168fb3c": "Kaede ：",
+  "ui-fd1104158d": "Kaori ：",
+  "ui-8f165f0138": "Homura：",
+  "ui-56277d56bd": "Miho  ：",
+  "ui-6f7e36ebb2": "Akane ：",
+  "ui-7e042e53f4": "Miyuki：",
+  "ui-9a1adcabd3": "Kotoko：",
+  "ui-233e1fdd21": "Hikari：",
+  "ui-94107f2b20": "Kasumi：",
+  "ui-b88263255d": "      ：",
+  "ui-e0e87ebaf2": "Maeka",
+  "ui-7786283311": "Sumire",
+  "ui-00a7ccbb92": "Ijuin",
+  "ui-e323aea4cd": "Sakura",
+  "ui-2a7d4f9b36": "Yae",
+  "ui-9e07e1efcd": "Shirayuki",
+  "ui-537121c63c": "Ichimonji",
+  "ui-309ef8478c": "Kotobuki",
+  "ui-4cd312d7d7": "Minazuki",
+  "ui-0475f50cdf": "Kasumi",
+  "ui-2b41378e52": "a sports college",
+  "ui-9c4561d89a": "a top art college",
+  "ui-25cde0c887": "a top university",
+  "ui-6a23cdbff2": "economics department",
+  "ui-6ddce00bb3": "engineering department",
+  "ui-f5086c0f6c": "literature department",
+  "ui-25484654ab": "law department",
+  "ui-9e520e9f55": "science department",
+  "ui-760923eeaa": "Japanese lit. department",
+  "ui-88d1e0c04f": "a design school",
+  "ui-50f3665026": "a computer school",
+  "ui-c8ae8a2f8c": "a top language university",
+  "ui-df2144b498": "cooking",
+  "ui-387893d43f": "fashion",
+  "ui-71699e953b": "nursing",
+  "ui-c80df3eec2": "office work",
+  "ui-213f0dc0c0": "agriculture department",
+  "ui-a2be5a2814": "a business college",
+  "ui-365a0d35af": "a junior college",
+  "ui-02f17fee86": "design",
+  "ui-b4d5f27f8e": "computer",
+  "ui-923e8bc1d2": "a second-rate university"
+ },
+ "narration": {
+  "key": "G_ENDING_NARRATION-20dc8691",
+  "entries": [
+   [
+    114138646,
+    "bae913fe3d35041de6acf6daa3116acf31d68436e9dc6dc67dbfecf29d1d2807",
+    "And so,\nmy three years of high school ended."
+   ],
+   [
+    166965479,
+    "158efe1cd4bfc83bfdda04a7264cde01433f4dc0643ccc7b58bfbb4ef58affe5",
+    "Looking back, I feel like\nall I ever did was read books."
+   ],
+   [
+    58156906,
+    "9903ec5c3fb1edeb8c48c7e14dac5a7d3b014f9fa7155808493e4847adde85a0",
+    "Looking back, I feel like\nall I ever did was run experiments."
+   ],
+   [
+    105202472,
+    "be11596dc1736d99cf884d8d8af4d85bcfbcb5623072e5b60911b51f866b2fe7",
+    "Looking back, I feel like\nall I ever did was paint."
+   ],
+   [
+    261508233,
+    "dab9720c217c9bcfb687d4053b01538efdf98a6441876406958b4f973e6a8fed",
+    "Looking back, I feel like\nall I ever did was work out."
+   ],
+   [
+    265967110,
+    "10d0d509099a2f0108db28149daeb105fc2344df977f32d7b47c85ee214fb2b2",
+    "Looking back, I feel like\nall I ever did was go to club."
+   ],
+   [
+    267287872,
+    "64d97d05915d4091f7ec3cb38b48aefcf528381c4d920c5163c1395638793d27",
+    "Looking back, I feel like\nall I ever did was hang out."
+   ],
+   [
+    174215175,
+    "dd823010cd306cc3d0192c0dadf28822d6e78b9d4fd868d5a00e4f1eb1183f86",
+    "Looking back, I feel like\nall I ever cared about was my looks."
+   ],
+   [
+    72965720,
+    "6797203efb297518984694209f8ba0550fb6721fe4e6edfce6a0118f760ffe8c",
+    "Looking back, I feel like\nall I ever did was sleep."
+   ],
+   [
+    95531672,
+    "7e8f6b5ccdb95f00bf4b9199edc31567591ba10fced6868d6133093b7b1dddda",
+    "Anyway, I'm glad I graduated\nwith top grades."
+   ],
+   [
+    142483604,
+    "bc5dd1fbf03ee55e0fe687e7c0dfc2047438e00372ff06b535b29deaa6b86e3b",
+    "Well, whatever the case,\nI'm glad I graduated safely."
+   ],
+   [
+    155257797,
+    "74296ae28da327b0388710a4c9f36ae8514ffaa93027b2440bf141893f5c43fd",
+    "Now, I've decided to join the circus\nand tour the whole country."
+   ],
+   [
+    265104542,
+    "52cfd47c2c726b08d0417128f4a1141d6c8e67b2a92bae9d41d8a2d05244a05a",
+    "Now, I'm going to travel the world,\nworking all kinds of jobs\nto better myself as a man."
+   ],
+   [
+    197571949,
+    "ab8806115941b5ead92f06b3d3a1d0d89c19b61a422660a293120f0b532f8123",
+    "Now, I'll join a theater troupe\nand work hard to be a famous actor."
+   ],
+   [
+    15235409,
+    "6f34a55137c9311ab834dd7d5cf80beb967ee19c8f8f3ef96dc2c24add3193fa",
+    "Now, I'm going to create dreams\nat a famous game company."
+   ],
+   [
+    267941404,
+    "a64cf697a719014cc16f068b78a25a08ff8a937c475d5fe4e09ec524ae957d27",
+    "Now, I'm going to study abroad\nin Vienna to learn music."
+   ],
+   [
+    109954260,
+    "b6548eedf010688e571f26fd5166dbeb30820bd519d9e5e6b57d7e3b0ccf0c88",
+    "Now, I'll found a new school of tea\nto pass down to future generations."
+   ],
+   [
+    685328,
+    "ea59357826e0166d3089dc0320a3e21faf3f160f799d7f00f609ec74d0528fe0",
+    "Now, I plan to do volunteer work\nin poor countries around the world."
+   ],
+   [
+    214715942,
+    "d9cdad85d076fa86cd88c806d965d30bfb9c206733f75f78d9552a7b6f4ee8a2",
+    "Now, I'll do my best in the tough\nworld of pro baseball."
+   ],
+   [
+    138974041,
+    "6ab0383476a99cb0205e5132e3dbbb73b5552b2d284f3ca31aed5a3488174003",
+    "Now, I'll do my best in the tough\nworld of pro tennis."
+   ],
+   [
+    38928166,
+    "e337c7553a93002f0f5ef122b2b29b6624ed4ff97ba35f1b624155450a80d201",
+    "Now, I'll do my best in the tough\nworld of corporate track and field."
+   ],
+   [
+    205060697,
+    "18f127807f71d39a7e2fd6940c4b1d6a2da775b6748ec991db2357234b4b35e6",
+    "Now, as a pro volleyball player,\nI'm going to do my best\nin that tough world."
+   ],
+   [
+    145970315,
+    "78dbe187e8bbab572236b68d986c0c10ea77cf6b667a735d104ac52795dcb6a2",
+    "Now, while honing my kendo skills,\nI plan to teach kendo\nto the local kids."
+   ],
+   [
+    423802,
+    "ca3b838e9f85f75c72970b414e4b8cbf518de09d30d32445182c3ce5d704708e",
+    "I got into a top-rate university,\nso I have no complaints."
+   ],
+   [
+    230915746,
+    "df4847b426e53a45421881ec77a3618805dcf80301c7ecc370cf157c2a877e33",
+    "At least I made a second-rate college,\nso I have no complaints."
+   ],
+   [
+    217900521,
+    "07296bba3594b403d58ae655f2fd3fac595316c066430590a5e274d8392ac7ad",
+    "At least I made a third-rate college."
+   ],
+   [
+    68903036,
+    "da8de8fda2bcf66beeb91517d380798dda0377a1d5c0ed3164c08855fee06adc",
+    "I got a job at a top-rate company,\nso I have no complaints."
+   ],
+   [
+    104423984,
+    "f25e2086cb75c7bbc65cf4aacbc6be422cb59a332f465766ed2f1fc021425dc8",
+    "I got into a second-rate company,\nso I have no complaints."
+   ],
+   [
+    126475478,
+    "a445a413844d692acc2e3b4b3a0973c4fdce11c4f3d2a91186222d8618356ebf",
+    "At least I made a third-rate company."
+   ],
+   [
+    32756585,
+    "4446dd35b9628d15e46eed4aec2d7b54c67c33020153132571c483d97c252f43",
+    "Sadly, I failed the top-rate college,"
+   ],
+   [
+    57259484,
+    "65a6ec1c2966f6985eb457ac480463510114a8d1423e27b5042fd561baad296a",
+    "Sadly, I failed the 2nd-rate college,"
+   ],
+   [
+    234152230,
+    "0c464150642aeddadcfcb4451c8876f6f3c69f76fd0a701ce60487b24d44be1d",
+    "Sadly, I failed the 3rd-rate college,"
+   ],
+   [
+    61020771,
+    "dd04400b65b55be5caf120060b8e1be0d8ae3ba12bdd6e87fb4ec522b9c2f33c",
+    "Sadly, I failed the top-rate company,"
+   ],
+   [
+    168194280,
+    "c95a165bba536d1720a21cb34a436ec4c90a9501a384601a99cd0733eb3dd110",
+    "Sadly, I failed the 2nd-rate company,"
+   ],
+   [
+    66887659,
+    "a83dabc7606939011acea28b84ecc47b8a18a5593afe98ca18cf0321314e0ee2",
+    "Sadly, I failed the 3rd-rate company,"
+   ],
+   [
+    136523611,
+    "8a5666f1051ddc6b9f2c04874905e0d982dc18d97966152599f4ab9a7e036d5b",
+    "so I decided to go to trade school\nto develop my talents."
+   ],
+   [
+    132410744,
+    "183607289ce72170d3ecca90075ec6e56e9476b1d45118f76d5ac157daaa28b7",
+    "so using my bits of knowledge,\nI'll get a media job\nthrough an acquaintance."
+   ],
+   [
+    3916402,
+    "683189e401a510397f602db1a2cfdfa5fe76b4b8730e8c5c5f9e7c434384db04",
+    "so after being scouted in town,\nI'm entering show business."
+   ],
+   [
+    196935731,
+    "3f32724935a48b80ebfcace6232992add1082f8926a541068143abbd23a61d3d",
+    "so maybe for my guts, the Self-Defense\nForces recruited me,\nand I decided to join."
+   ],
+   [
+    221293109,
+    "5874fa4e30cd35146bb9236790f44577913d0163d4017ec8b439fda39916872c",
+    "so I'll study hard for another year\nand retake the exams next year."
+   ],
+   [
+    2477167,
+    "1521170e7565a898c470bdb815b42de764f29560b4859992765728f2d979671b",
+    "so I'll work part-time for now\nuntil I decide what to do."
+   ],
+   [
+    15550407,
+    "fa50cd00af2588308826501071658025447a43e0c2a34f37101ea28b3c41f0ff",
+    "Come to think of it, {ins:37}\nis going to continue\nworking as a teacher.\nHer doubts are gone now,\nand she walks her chosen path\nas a teacher with conviction.\nYes, not alone, but with me…\nJust as this school's legend\nwill be told forever,\nour love, too, will be eternal…"
+   ],
+   [
+    93711203,
+    "4d76d53623bce61648f75eea1d3190e13bad4be01ffe064659b445e443fb1db4",
+    "…"
+   ],
+   [
+    169448380,
+    "ed6cd102c71e86aba45b166f2857d0047203fbed896594d5bb935fab4353fac3",
+    "By the way, {ins:38} will also\ncontinue track and field\non a corporate team.\nI guess we'll be training\neach other from now on.\nShe's cheerful and cute,\nand everybody likes her,\nso I worry a little,\nbut we'll walk together forever.\nJust as this school's legend\nwill be told forever,\nour love, too, will be eternal…"
+   ],
+   [
+    29897374,
+    "1ef89f214ff6e686a68c7009c390f28479f01ba67ca499e3a2b4970d726303ff",
+    "Come to think of it, {ins:41}\nis going to attend {ins:42}."
+   ],
+   [
+    126567401,
+    "e87c06de55c5e80ff64b3265b6a7a6e406f94294e37c804d46953117bb733635",
+    "Come to think of it, {ins:43}\nhas decided to aim to be\na fashion model."
+   ],
+   [
+    13323631,
+    "a731c4138246fe3278dde5cbe06ea48eec02c91260182dac6b10342a6182e1ef",
+    "Until I come back to Japan,\nI'll miss {ins:44},\nbut I know she'll wait for me.\nJust as this school's legend\nwill be told forever,\nour love, too, will be eternal…"
+   ],
+   [
+    211722019,
+    "578cbd9bd5361bc4610f640c436fbe533bbcfca2fef089ace035941d9fe9d522",
+    "Come to think of it, {ins:47}\nis going to attend {ins:48}."
+   ],
+   [
+    62307431,
+    "8856fc9625e7b3ab641027bae3e74f0297f4d47e237ee4a70eda374038ea2ab8",
+    "Come to think of it, {ins:49}\nhas decided to aim to be\na fashion model."
+   ],
+   [
+    39652570,
+    "2432c024de746f14e5b4209e7c665385a50b38c78815b186c45475865485f301",
+    "I have to study hard so I can\nget into college next year…\nShe's so lively, cute,\nand well-liked by everyone\nthat I worry a little,\nbut we'll walk together forever.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    196105060,
+    "74946d0ce8d5d35ae84f7e55511e839c08d1905d10364bfc907164cdd51ee9ca",
+    "With so much time on my hands,\nI can see {ins:51} anytime,\nthough I'm making her worry a lot."
+   ],
+   [
+    203870031,
+    "5018e5e01d69df0b95e0cf89c1472a7156b6d8eb1e766a05cb47644443739352",
+    "Oh right, {ins:53} will be\nattending {ins:54}."
+   ],
+   [
+    221675478,
+    "4bd5b27f78cdfbfaf0f57679ed276cdcd54dd567a7c019347e97fe3a51522a6a",
+    "Oh right, {ins:55} decided to\npursue fashion modeling."
+   ],
+   [
+    26968001,
+    "c634355282d907e609bf9b735cc824b3635a46a70e902c3bbca632d4b8036a8c",
+    "She's so lively, cute,\nand well-liked by everyone\nthat I worry a little,\nbut we'll walk together forever.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    176913103,
+    "5f6da48410c3ef926a43b2463e637804ae8438b072eff0eb03aef0e460b04ce4",
+    "Also, {ins:57} will be going\nto {ins:58}'s {ins:59}\ndepartment too.\nWe're already making plans\nfor our college life together.\nShe's so lively, cute,\nand well-liked by everyone\nthat I worry a little,\nbut we'll walk together forever.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    266044967,
+    "51fae9f1dfadfff211b6440573bffc14fc4ba10154496a90b63087c583b9e4a1",
+    "By the way, {ins:61} will be\nattending {ins:62}.\nAt different schools, we're both\nstudents, so we'll meet up plenty.\nShe's so lively, cute,\nand well-liked by everyone\nthat I worry a little,\nbut we'll walk together forever.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    206034500,
+    "7b7ea150c04f78141f10f54d9a0b19efc4adccc9c67ada29216f66bcbbb3a5e7",
+    "By the way, {ins:65} will be\nattending {ins:66}."
+   ],
+   [
+    200382646,
+    "5284bd5bc4b89daa7c9f823b5cb72d0814d67963e5120ad8bc5444b9a3f32c24",
+    "By the way, {ins:67} decided\nto aim to become\na fashion model."
+   ],
+   [
+    86976476,
+    "37c93f3047781e3b7470ca21b58e12b230b4e4c611510db20a0cf737a73bc2c9",
+    "Since we chose different paths,\nwe might not meet as often.\nEven so, I'm not worried.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    103419804,
+    "8c8c1166b6ed2248451b1bcff553ead210cfa1bc4871794b2a7ecccab19140a1",
+    "By the way, {ins:39} will be\nattending {ins:40}."
+   ],
+   [
+    22944617,
+    "040cc8fff5af8942c5785cfecf7b8cfe3443c284a3302a2692bf3ba45da5c4bf",
+    "By the way, {ins:42} decided\nto refine her traditional art sense\nby apprenticing under a\ntea ceremony grand master."
+   ],
+   [
+    147502633,
+    "4ad81053442119f088a5a4f101e9b201e7cff7ea12b880240f1b8327576f6811",
+    "By the way, {ins:43} decided to\npursue kimono modeling."
+   ],
+   [
+    256259531,
+    "1993d859aff7db404aaaca56ec6a09360cfd5bc3589b61eb6f2430c1648fa73c",
+    "Until I return to Japan,\nI won't get to see {ins:45}.\nIt'll be lonely,\nbut I know she'll wait for me.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    208468890,
+    "570ff3f03394054129fac2184647331857c132c9c2b174047a32a91e09179da4",
+    "Until I return to Japan,\nI won't get to see {ins:46}.\nIt'll be lonely,\nbut we'll stay in touch and work hard.\nThe bell's legend came true.\nStill, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, always…"
+   ],
+   [
+    251075374,
+    "8ac3b95db10f7fc1856cbc9860165667562e1d784a3dc4779e44dbca511cadd4",
+    "By the way, {ins:49} will be\nattending {ins:50}."
+   ],
+   [
+    110668552,
+    "412c756fd18fb43b85e7c4cacc234cec271ebd194c70c938e187d0c43a992e74",
+    "By the way, {ins:52} decided\nto refine her traditional art sense\nby apprenticing under a\ntea ceremony grand master."
+   ],
+   [
+    136791784,
+    "9ecdb81fefc96fd13891becd33df8e5ed1d661c3836e109b3a2939a0d1648236",
+    "By the way, {ins:53} decided to\npursue kimono modeling."
+   ],
+   [
+    233640803,
+    "6a26f1da2f5a3037de1b9410772e0c2e72cf7bcd6d4c77ae240509fa2ad1872d",
+    "I have to study hard so I can\nget into college next year…"
+   ],
+   [
+    51331660,
+    "afde85f5da1e80ecd3a7d9882ca8b2f747699faab58af7f06891a9c654f1969c",
+    "She's strong-willed,\nbut by supporting each other,\nwe'll walk together forever.\nJust as the school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    59125748,
+    "fa7510caa666f2e2a6d6ad1cda9dd34f2cbca9cf85b900e1d60a9a3af79aadbe",
+    "She's strong-willed,\nbut by supporting each other,\nwe'll understand each other more.\nThe bell's legend came true.\nStill, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, always…"
+   ],
+   [
+    34328231,
+    "f5f47bf82e96b4be21ffcfd055fc8d0bfe0d8847873991d45f2223100ca377ec",
+    "With so much time on my hands,\nI can see {ins:56} anytime,\nso she'll likely push me hard daily."
+   ],
+   [
+    39215709,
+    "33b551def5bd6982ff3f5a6830584416d9038465c690ec6c2591a74246a97938",
+    "Oh right, {ins:58} will be\nattending {ins:59}."
+   ],
+   [
+    31890317,
+    "359979994e9400f9fb2e113091b61a8c790f8652b923fdc41935381b3a084f39",
+    "Oh right, {ins:61} decided\nto refine her traditional art sense\nby apprenticing under a\ntea ceremony grand master."
+   ],
+   [
+    1133835,
+    "08d3cb9d8b7acd1c148ca42b09f71bf6b9ce871f9f337cce591b6ac7823e6d49",
+    "Oh right, {ins:62} decided to\npursue kimono modeling."
+   ],
+   [
+    175200051,
+    "468fa71320c17c682d4b2db3766d5bc9f83dcb5c802e87cc50160a43cca3d76c",
+    "Also, {ins:65} will be going\nto {ins:66}'s {ins:67}\ndepartment too.\nWe're already making plans\nfor our college life together."
+   ],
+   [
+    244687359,
+    "90f4e4765e243fc25f211aa9b5795a864eafcad121a2741533e647d534f84c2c",
+    "By the way, {ins:70} is going to\nattend {ins:71}.\nDifferent schools, but we're both\nstudents, so we'll have lots of time."
+   ],
+   [
+    122265350,
+    "d7755120b6edce21c8eaecb1c7810aaac28781243a93391c7785ed79a64c16b5",
+    "By the way, {ins:75} is going to\nattend {ins:76}."
+   ],
+   [
+    138589596,
+    "7528f53f40b525e6792dc6b5147a406f269e790a4f9a43df4de9f6b3a40389fe",
+    "By the way, {ins:78} is going to\nfurther refine her traditional sense\nby apprenticing under a\ntea ceremony master."
+   ],
+   [
+    113678782,
+    "19caea8685880016cc64d5b16a3e86f88a96a1df01625c9f9870c967894e6d68",
+    "By the way,\n{ins:79} is going to aim to\nbecome a kimono model."
+   ],
+   [
+    218907214,
+    "796eb181fbf1d7295fb0386e2d374ac09690d029729ef561fde5817f3b9bbfed",
+    "Since we chose different paths, we\nmight have fewer chances to meet.\nStill, I'm not worried at all.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    36958840,
+    "80ffcbf0f44fc238987ff56047633ebd1816b4c5d4d213b92d93d957f8dd6fe9",
+    "All the more reason to\ntreasure the time we do have together.\nThe bell's legend came true.\nEven so, without relying on a legend,\nI want us to build our own bond.\nTogether forever…"
+   ],
+   [
+    78015296,
+    "8059624aa016f0f75b7f491b06587fb9a793822f458549175c264d69c5724d6c",
+    "By the way, {ins:39} has\ndecided to attend {ins:40}\nfrom now on."
+   ],
+   [
+    229295048,
+    "6bfdfa77c7f9970eb306b4427d24355758d7090be4068d89a0c737abe633b416",
+    "By the way, {ins:42} is aiming to\nbecome a magazine writer."
+   ],
+   [
+    233410218,
+    "81e91b32f82baefc961113c1e781844df22428647dca1716fb71fa0f70ea0a30",
+    "By the way, {ins:43} will work\npart-time while aiming to break\ninto show business."
+   ],
+   [
+    77330849,
+    "af25a5859d4b04b1713989277652fd0ba3c63fb7e3917216c78ceb55bdf82cf4",
+    "Until I return to Japan,\nI'll miss {ins:44} terribly,\nbut I know she'll wait for me.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    251897888,
+    "af2551dfcc7c66bf64ccda445c27d951c43957d13df8672256d7322715b68573",
+    "By the way, {ins:47} has\ndecided to attend {ins:48}\nfrom now on."
+   ],
+   [
+    127783147,
+    "0730d64c4ae2631d740caac447688412e0eb019b274244dac886006237be8d36",
+    "By the way, {ins:50} is aiming to\nbecome a magazine writer."
+   ],
+   [
+    12749042,
+    "e16837159a70c171f09bdc572864923b28cbeacd7a9a57374777527d01d2d73f",
+    "By the way, {ins:51} will work\npart-time while aiming to break\ninto show business."
+   ],
+   [
+    234436927,
+    "136469a969c0aa62c3de0e823f47325f2fcd28257bfe8eeec015d06387caf419",
+    "I have to study hard so I can\nget into college next year…\nBeing with her still brings\nplenty of bad luck,\nbut as long as I look out for her,\nwe can walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    100182972,
+    "7cc3816c28a4fabe2e427ae7092f3d47be062d303bce173998f0f7c9e8504b92",
+    "By the way, {ins:53} also\nstarted working part-time.\nShe dreams of entering show business,\nwaiting for her big break.\nI need to find a goal and work hard too.\nBeing with her still brings\nplenty of bad luck,\nbut as long as I look out for her,\nwe can walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    257872303,
+    "f10656217139e3b5e9d56a9bb9d69de5f9d9f35fe1c077f085f98c5be6fb07f3",
+    "With so much free time,\nI can see {ins:55} anytime,\nbut I must find a steady job soon…"
+   ],
+   [
+    229700133,
+    "9de477faa025bed1085eb2410fc659f43da24610f8ad4c09c3fd9b7b7e2e5c34",
+    "Oh right, {ins:57} has\ndecided to attend {ins:58}\nfrom now on."
+   ],
+   [
+    37471600,
+    "9ad73aa88e2e373d9fafc88a36ce29ed00b867feca4aab82f54201760c2af0e7",
+    "Oh right, {ins:60} is aiming to\nbecome a magazine writer."
+   ],
+   [
+    175601905,
+    "baa04d56f188f7d29036caa9d1600dadfe27601f09a0878c7eb7e006e42cda59",
+    "Oh right, {ins:61} will work\npart-time while aiming to break\ninto show business."
+   ],
+   [
+    257613210,
+    "e63a5e5f079fa28dcb25a851ec515158e7a1ef6741ac75f2efaa5733aa88fe8e",
+    "Being with her still brings\nplenty of bad luck,\nbut as long as I look out for her,\nwe can walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    114614405,
+    "93f2b2e74bf8f40f7aa9cd7c8e372c7cbdf0a374aefaf3a5e0f4e00dbc5c6d70",
+    "By the way, {ins:63}\nstarted working part-time.\nShe also dreams of show business,\nwaiting for her big break,\nand we talk about how nice it'll be\nto work together as equals someday.\nBeing with her still brings\nplenty of bad luck,\nbut as long as I look out for her,\nwe can walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    168601895,
+    "4addd15dc9d25581b1945294fef09371fd8ed49efd63a10aae6c4ce7d6a6bfc4",
+    "By the way, {ins:65} is going\nto the same trade school as me.\nWe're already talking about\nour upcoming school life together.\nBeing with her still brings\nplenty of bad luck,\nbut as long as I look out for her,\nwe can walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love will last forever too…"
+   ],
+   [
+    233825138,
+    "3fe588889f5e46e2b1886a4d33e990c007e91a7f76f57c817578d347d5b5cfcb",
+    "Come to think of it, {ins:67}\nis going to {ins:68}\nnow.\nDifferent schools, but as students,\nwe'll have plenty of time to meet.\nBad luck still follows us around\nwhenever we're together,\nbut I'll protect her as we walk\nthrough life side by side forever.\nJust as the legend of this school\nwill be passed down for eternity,\nour love will last forever too…"
+   ],
+   [
+    184762240,
+    "802f96f1844c11a6eb8465bb71bf945e559497c4baa5fb44f5fa53392a6d3057",
+    "Come to think of it, {ins:71}\nis going to {ins:72}\nnow."
+   ],
+   [
+    196759883,
+    "9db4922c441381032430b8c77fc8bd9238f93f87c4e1c6fd5e99c78ed91a6047",
+    "Also, {ins:74} decided to aim to be\na writer for a local magazine."
+   ],
+   [
+    186866286,
+    "185af685f93b07abe2f7f2a103e557e95b8988167ac17618868572804e870661",
+    "Also, {ins:75} is going to\nwork part-time while trying\nto break into show business."
+   ],
+   [
+    58323585,
+    "395d7042303d54a20794ee2274c9d7c6045652e10d791f559ec1ffaf7b0d68fd",
+    "Come to think of it, {ins:39}\nis going to a {ins:40}\nvocational school."
+   ],
+   [
+    32097114,
+    "b5cf5bd18c2f7ce621d42315cfc2d766c2d4d203a6cf401b24fa40d6ef425088",
+    "Come to think of it, {ins:42}\ntook a full-time job right\nat the local diner."
+   ],
+   [
+    10470181,
+    "6624f69ea583557ac44a2f6afad428ae50a2be8f14bcacfb0205dbf93779fd26",
+    "Come to think of it, {ins:43}\ngot a job at a restaurant\nin town.\nIt seems the owner wants her\nto be their poster girl."
+   ],
+   [
+    129863987,
+    "3ee33fbfc619357c1c81fdaeb0ef7c82bbff46c185d083422d48d7fb087a63fa",
+    "Until I come back to Japan,\nI won't get to see {ins:44},\nwhich is lonely,\nbut we'll keep in touch and work hard."
+   ],
+   [
+    85286925,
+    "7020a76787bf7973b98bebb942016214d7b4fa9ff490b743884d9729463ffeb3",
+    "Her brother still scares me,\nbut one day I'll prove myself\nso well he won't be able to complain.\nShe's gotten even cuter lately,\nwhich worries me a bit,\nbut we'll walk together forever.\nJust as the legend of this school\nwill be passed down for eternity,\nour love will last forever too…"
+   ],
+   [
+    99858614,
+    "91276fe2d3182b336ec7dc225d6ae7c32fcb3fdbe7289dccd81857c7f0e41286",
+    "She's gotten even cuter lately,\nso I plan to better myself\nto be a guy worthy of her.\nIt's a shame the Legendary Bell\ndidn't ring for us,\nbut we'll keep building our\nrelationship from here on out.\nTogether forever…"
+   ],
+   [
+    120114883,
+    "cb4d1a2b6c72e9daec72ed786fababffe6b6ea54bf026a5c62dabfc200a43817",
+    "Come to think of it, {ins:48}\nis going to a {ins:49}\nvocational school."
+   ],
+   [
+    87432057,
+    "8e523ff254448511b8797b4943478512fa9e23f8d76919feaf4e1171ea63389d",
+    "Come to think of it, {ins:51}\ntook a full-time job right\nat the local diner."
+   ],
+   [
+    236551067,
+    "4fbdbab8a4bd5c205b8d6348a06c3344582bb8a4fcd980584a33f06356b20593",
+    "Come to think of it, {ins:52}\ngot a job at a restaurant\nin town.\nIt seems the owner wants her\nto be their poster girl."
+   ],
+   [
+    73359049,
+    "49ca3dbc681579541d5ba838e7b0d8f7be171a73de197137bc72e4b570c2b52c",
+    "With so much free time,\nI can see {ins:55} whenever,\nbut I need to find a steady job soon…"
+   ],
+   [
+    218973875,
+    "bb319b99134f9061392c6a6d74b11d7b92dff73c9f6983986cbe1287b0c7275f",
+    "Oh, that's right, {ins:57}\nis going to a {ins:58}\nvocational school."
+   ],
+   [
+    117485333,
+    "6fb652a6116dbf1317736b132247df614714529902d3eb7976e5bcd3e0ae84ad",
+    "Oh, that's right, {ins:60}\ntook a full-time job right\nat the local diner."
+   ],
+   [
+    81962333,
+    "c6a55a5a9dcb153cf670e3254174ce45e08ce2da66409f640f376c4b5aed87b3",
+    "Oh, that's right, {ins:61}\ngot a job at a restaurant\nin town.\nIt seems the owner wants her\nto be their poster girl."
+   ],
+   [
+    153406971,
+    "1af3be176c065d1eb49f5ec760ab05736ffe085fce536cc5f356ce4fae38f373",
+    "Come to think of it, {ins:64}\nis going to a {ins:65}\nvocational school.\nDifferent schools, but as students,\nwe'll have plenty of time to meet."
+   ],
+   [
+    11085280,
+    "494d8efbe4ab9feb032e2a7243af9fa2c73f48e5ce9382b6ca2a9f2a17a6898e",
+    "Come to think of it, {ins:69}\nis going to a {ins:70}\nvocational school."
+   ],
+   [
+    37993555,
+    "4274aec6430d5677e3ffa2948fc04ceff8b69d00b0f40ff6628ee9ed4fffd774",
+    "Come to think of it, {ins:72}\ntook a full-time job right\nat the local diner."
+   ],
+   [
+    83725887,
+    "5c568a5d5e43230f8d4994190bcb78921ba1b399b74700a3a0a8bb3bf775e603",
+    "Come to think of it, {ins:73}\ngot a job at a restaurant\nin town.\nIt seems the owner wants her\nto be their poster girl."
+   ],
+   [
+    59652477,
+    "098d71ba05c6fc4a037ea90ec876264e2106b02d1cecc253b0554857e613cda4",
+    "{ins:74} and I chose different paths,\nso we might not meet as much.\nAll the more reason for us to\ncherish the time we do get together."
+   ],
+   [
+    192931418,
+    "3713fe989869f748fa93c3097c6c49beb03c5502c9f6bf3dc2ac8c5c4aef47d9",
+    "Also, {ins:39} is going to {ins:40}\nfrom now on."
+   ],
+   [
+    259010693,
+    "ea9563e15ae92c3ab6e12a4d26fedfa628593c8c66431510b2a7f68c261e50f0",
+    "Also, {ins:42} decided to aim\nto become a screenwriter."
+   ],
+   [
+    32406552,
+    "7d2e99798b4e1ac549a9b497537260235e9712634c5c34bcbc2b4f8bb3f906ff",
+    "Come to think of it, {ins:44}\ngot a job at a TV station,\naiming to become a director\nfor children's shows."
+   ],
+   [
+    205414886,
+    "00e71983425290cdd805c22b99079ff2e64b940bfefec463e64ab62995c90de2",
+    "Come to think of it, {ins:46}\ndecided to pursue modeling\ntogether with Maho."
+   ],
+   [
+    252719206,
+    "4f361e5668d776fe543c522699013532a18dcc38c143a76030a447153a512f48",
+    "Also, {ins:47} decided\nto pursue modeling."
+   ],
+   [
+    245092177,
+    "4849c46ec9c6f54330e0dd6d5a272b5b7bb3e1e41b682f542507fd530b7c8d68",
+    "Until I come back to Japan,\nnot seeing {ins:48} will be lonely,\nbut I know she'll wait for me.\nJust as the legend of this school\nwill be passed down for eternity,\nour love will last forever too…"
+   ],
+   [
+    178192015,
+    "da742c596c9ad897ffbf84482b0e0c0d8350f20fa5b6a55a4e4d156150f8dc3f",
+    "Come to think of it, {ins:51}\nis going to {ins:52} now."
+   ],
+   [
+    204651876,
+    "9db8a89b41689c8eb12e7e976e561d9f3f556841badeac49c029a724d6716251",
+    "Also, {ins:54} decided to aim\nto become a screenwriter."
+   ],
+   [
+    213478176,
+    "0b6496191dff643a13ce578b85275184685d2e945bf1888d1eff80a000e49481",
+    "By the way, {ins:56}\ngot a job at a TV station,\naiming to become a director\nfor children's shows."
+   ],
+   [
+    160960729,
+    "9343367464c4fa38b3491c72451c999d91de718fe0167ac82f53b05137636b97",
+    "By the way, {ins:58}\ndecided to pursue modeling\ntogether with Maho."
+   ],
+   [
+    88434463,
+    "25808e0370c4f4492438d72e71a2f37a66ebd67236f6c8bc76651ac2b8819197",
+    "By the way, {ins:59}\ndecided to pursue modeling."
+   ],
+   [
+    185830066,
+    "e6bcffadb92e088b1965b248605b81ef80b0d1d2d98010d7b293c380cbd911b5",
+    "I'll work hard to get into\ncollege next year…\nShe still hasn't broken her habit\nof escaping from reality,\nbut I understand that about her,\nand we'll walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    158908386,
+    "d33ad8acf8365267008440ebf8f7336bf5cd23f73ab6ce2a547cb909f05f5224",
+    "I have plenty of free time,\nso I can see {ins:61} anytime,\nbut I need to find a steady job soon…"
+   ],
+   [
+    154256041,
+    "3f9e6df5051157ec689b48a50460465f63d6e598584f4451bee66dab303cd79b",
+    "Oh right, {ins:63}\nwill be attending {ins:64}."
+   ],
+   [
+    198771463,
+    "698d13983dbc6329b552ef152b5e5cc8173776a746c6aadab6fc58163f1aee5b",
+    "Oh right, {ins:66} decided\nto aim to become a screenwriter."
+   ],
+   [
+    159788031,
+    "0996c0ff6ed7907c8cd8ac8c24c9def6a27d628067fb2daa46d9875c43e78f3a",
+    "Oh right, {ins:68}\ngot a job at a TV station,\naiming to become a director\nfor children's shows."
+   ],
+   [
+    213176095,
+    "10d4baf744e37ca91ab95d7b8cc9affb531d21b8dcb20c9773a5167107811716",
+    "Oh right, {ins:70}\ndecided to pursue modeling\ntogether with Maho."
+   ],
+   [
+    63291137,
+    "b8b7c325274318bba03a69b74e2641b75b19850ceefbb7ec6c1accba6dd44f8b",
+    "Oh right, {ins:71}\ndecided to pursue modeling."
+   ],
+   [
+    163748106,
+    "4ad59b0297dcbf3f6869902b0b04894c84d0c0d6758b6b0166e2e28f5c21eaea",
+    "She still hasn't broken her habit\nof escaping from reality,\nbut I understand that about her,\nand we'll walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    226970192,
+    "1462495a8c1a1867fc4ed04eccb92a545350598c143327f367b300e779cbe571",
+    "By the way, {ins:73} also\nentered the media industry,\naiming to become a director\nfor children's shows.\nI guess we'll be helping each other\ngrow from here on out.\nShe still hasn't broken her habit\nof escaping from reality,\nbut I understand that about her,\nand we'll walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    183490013,
+    "443ca59bafe8ef9c58511bba030e9241710d20bb60ea5add30ef78c52781aac5",
+    "By the way, {ins:75} will also\ngo to {ins:76}'s {ins:77}\njust like me.\nWe're already talking about\nour upcoming college life together.\nShe still hasn't broken her habit\nof escaping from reality,\nbut I understand that about her,\nand we'll walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    252991949,
+    "e3778a45a841235a80162ae2136198aa90628ac4c68711be00f4f0c2f1275c57",
+    "By the way, {ins:79}\nwill be attending {ins:80}.\nWe're at different schools,\nbut as students, we'll meet a lot.\nShe still hasn't broken her habit\nof escaping from reality,\nbut I understand that about her,\nand we'll walk together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    190435873,
+    "7f8cad148ae0f22494cbf7ea693581627d560a54f937e60bc23fdfbcb6bc9a62",
+    "By the way, {ins:83}\nwill be attending {ins:84}."
+   ],
+   [
+    122027316,
+    "7fa0fd4024901dd76453e6a3e8c4d78db3421d373f0739297f4322de89a1a0b5",
+    "By the way, {ins:86} decided\nto aim to become a screenwriter."
+   ],
+   [
+    252544091,
+    "1a2e23ae9021a50d774127d604ed5974fa8b1b7a75c9906af6da91b38fc5bb55",
+    "By the way, {ins:88}\ngot a job at a TV station,\naiming to become a director\nfor children's shows."
+   ],
+   [
+    103121516,
+    "badd8529b565bc4f61f994210259371a4e119f41e2721b221c8bd914ebcc9583",
+    "By the way, {ins:90}\ndecided to pursue modeling\ntogether with Maho."
+   ],
+   [
+    242661881,
+    "25e3e975a669acd98521c103c6712fbd91af2e966da3dbad6d807281acfba1d3",
+    "By the way, {ins:91}\ndecided to pursue modeling."
+   ],
+   [
+    86711988,
+    "bfc3ec7a9212134d392af9934cd3a7ea1698230bf5b0083920eb9c8225c3144e",
+    "By the way, {ins:42}\ngot a job at a\nspecial effects video company."
+   ],
+   [
+    27711552,
+    "09dcacf15dc1ebc123b368d2721f3a9c31876f14d3a3e7f17bb08190a0b098f7",
+    "By the way, {ins:44}\nwent straight to work at\nAkai Orchard."
+   ],
+   [
+    86740455,
+    "1186e98d192bfd709a962daa45c47f50b839d6cdb04d99cbe484222ce037667d",
+    "By the way, {ins:45} started\ntalent training, aiming to become\na superhero show heroine."
+   ],
+   [
+    42862885,
+    "2c351f842fc4c7ec3b2e13d8b6e6756aff01036784742d2f84fbdc14e781ab29",
+    "Until I return to Japan,\nI won't be able to see {ins:46}.\nIt'll be lonely, but we'll stay\nin touch and do our best.\nThis school's legend came true.\nStill, we won't just rely on it-\nwe'll build our own relationship.\nTogether forever…"
+   ],
+   [
+    131499174,
+    "ac000dde7f4762f1c68b0d222f6ea08ffa36469099f58062c056a6e066f76805",
+    "By the way, {ins:52}\ngot a job at a\nspecial effects video company."
+   ],
+   [
+    10917116,
+    "24f9b279bbb7d4acb17d2fbb2e00cd2f99730c35ad5f5f1453657d3617d16341",
+    "By the way, {ins:54}\nwent straight to work at\nAkai Orchard."
+   ],
+   [
+    151622527,
+    "1e8980533372c172c1916f416a1857cea64c4079dfb4130ff38934719e7beb12",
+    "By the way, {ins:55} started\ntalent training, aiming to become\na superhero show heroine."
+   ],
+   [
+    163467923,
+    "72b30005db87d7510bd078bc3ee432bac45477961956f277f26a21144946e72d",
+    "I have to study hard so I can\nget into college next year…\nShe's still as rough around the edges\nas ever, but I look forward to\nhaving fun with her just as she is.\nOur school's legend has come true.\nEven so, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, forever…"
+   ],
+   [
+    181077945,
+    "1c2254cbd7f99a603980b0c6a07b66f2407a7ef5007d1113649ae93b086a4e41",
+    "I have plenty of time on my hands,\nso I can see {ins:57} anytime,\nbut I need to find a steady job soon…"
+   ],
+   [
+    31502796,
+    "0ab6de52edeefebfd9599fbcb5278846b4465c478884d9be3f4a0fc3b8ecc8bd",
+    "Oh right, {ins:59} will be\nattending {ins:60}."
+   ],
+   [
+    12597906,
+    "9c0ef4964249b3e84400c49bdb0c3dbca6072bbeb2d8493d318cc2ebd2e9db07",
+    "Oh right, {ins:62} got a job\nat a special effects\nproduction company."
+   ],
+   [
+    93140021,
+    "eaefdb20a85cfbe2d2716522338970336eedb5c5a2c9ee03fb50ecf647341155",
+    "Oh right, {ins:64} went\nstraight to work at\nAkai Orchard."
+   ],
+   [
+    129951646,
+    "41c3e0d1834deb7fcdba02f2a42101d08aa0c1d3bfb203f66ea94e2757522f44",
+    "Oh right, {ins:65} is training\nto be an actress, aiming to play\nthe heroine in a superhero show."
+   ],
+   [
+    11163828,
+    "c164be6bcad78e6ac46e3a25b3287f2a564658c15fc8dd67e5f1ed83e1b6bf5a",
+    "She's still as rough around the edges\nas ever, but I look forward to\nhaving fun with her just as she is.\nOur school's legend has come true.\nEven so, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, forever…"
+   ],
+   [
+    263380819,
+    "134c200a8c69d465fb9b4e2c742a713ba69ccd07d38076c7b179f6cee95002b2",
+    "By the way, {ins:67} will also\nbe studying engineering\nat the same university as me.\nWe're already making plans\nfor our college life together.\nShe's still as rough around the edges\nas ever, but I look forward to\nhaving fun with her just as she is.\nOur school's legend has come true.\nEven so, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, forever…"
+   ],
+   [
+    229518271,
+    "73b1b89806a0a26319f8257477b5a7b1d791d825248145c6993b82aa630cae87",
+    "By the way, {ins:69} will be\nattending {ins:70}.\nWe're at different schools, but since\nwe're both students, we'll see a lot\nof each other. She's still as rough\nas ever, but I look forward to\nhaving fun with her just as she is.\nOur school's legend has come true.\nEven so, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, forever…"
+   ],
+   [
+    121368463,
+    "37fd4dd8dc828d8699ca678777beda94fbba23c8af92db8b1a1e333b49d56278",
+    "By the way, {ins:73} will be\nattending {ins:74}."
+   ],
+   [
+    77160830,
+    "8caf8ec8841cdbf70368d24b6bed2eace0685d9886980e8314a268717f123e0f",
+    "By the way, {ins:76} got a job\nat a special effects\nproduction company."
+   ],
+   [
+    15013140,
+    "1547d48c31c400902152e3426b18e98619a0bb496f88889b52d67a8dc7ecac0d",
+    "By the way, {ins:78} went\nstraight to work at\nAkai Orchard."
+   ],
+   [
+    118087371,
+    "43711851335d6541c7f8cfa1c74a18f3a079a0b3e45ff55e9c3dcf392b254075",
+    "By the way, {ins:79} is training\nto be an actress, aiming to play\nthe heroine in a superhero show."
+   ],
+   [
+    22401750,
+    "977fb71259ea8e897b6f5236a63b920d3c505bc890322078b6ebe9df1913dc16",
+    "Since we chose different paths, we\nmight not see each other as much.\nAll the more reason to cherish\nthe time we do get together.\nShe's still as rough around the edges\nas ever, but I look forward to\nhaving fun with her just as she is.\nOur school's legend has come true.\nEven so, we won't just rely on it.\nWe'll build our relationship ourselves.\nTogether, forever…"
+   ],
+   [
+    117311104,
+    "1184de5584c9002ea5198aaa697462268ab176a28daffdd839db751a92f0e394",
+    "By the way, {ins:41} decided\nto pursue a career in modeling."
+   ],
+   [
+    45124614,
+    "de771d5c456513c22369976fbeaf2a163e4861dc351a3cc9808d63461b5f0f35",
+    "I won't be able to see\n{ins:42} until I return to Japan.\nIt'll be lonely, but I'll do my best\nwhile we keep in touch.\nShe's become so much brighter now,\nand she smiles all the time.\nFrom here on, we'll live our lives\ncaring for one another.\nJust as our school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    45747098,
+    "2a75e1fbe1f04669d958927718658d153818849ddce83e65bdf5a23099cbac0e",
+    "By the way, {ins:45} will be\nattending {ins:46}."
+   ],
+   [
+    84686699,
+    "93f78db5713f730736691a8261c4362188d5cb7b12e2f01d5cfb8df219af8db9",
+    "By the way, {ins:47} decided\nto pursue a career in modeling."
+   ],
+   [
+    87242212,
+    "53ba7fc8077670745c0a01f8fc311204233a673facb5368376879262f8195d4b",
+    "I have to study hard so I can\nget into college next year…\nShe's become so much brighter now,\nand she smiles all the time.\nFrom here on, we'll live our lives\ncaring for each other. Forever…\nYes, just as our school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    15301334,
+    "a2d216a6b1e94b95e4470ff558730ec8f7372e610afe8a8d72e01a167ed124ce",
+    "I have plenty of time on my hands,\nso I can see {ins:49} anytime,\nbut I need to find a steady job soon…"
+   ],
+   [
+    117646980,
+    "a8ba252298481d618768495ec696a401ef810079d7c4cec7a4b950812eea1708",
+    "Oh right, {ins:51} will be\nattending {ins:52}."
+   ],
+   [
+    172958134,
+    "2d8a535b6c7b6c9ab91a9a3ef5e76d26da69ff260dab1f3f2fbe94098f54d0bc",
+    "Oh right, {ins:53} decided\nto pursue a career in modeling."
+   ],
+   [
+    147036204,
+    "a9e5d36e3a7e32005e8ca55d24641c8239eec3e563f89a23aa349dc0f4bf7463",
+    "She's become so much brighter now,\nand she smiles all the time.\nFrom here on, we'll live our lives\ncaring for each other. Forever…\nYes, just as our school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    94112486,
+    "d396b2069935fc44d86218dab4cdb4a3ecca4689bd8ed65742dd9d89398c892e",
+    "Also, {ins:55} is going to\nplay volleyball\nprofessionally too.\nI guess we'll be pushing each other\nto get stronger from now on.\nShe's become so much brighter,\nand she smiles a lot now.\nFrom here on, we'll care for each other\nas we go through life. Together…\nYes, just as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    87216590,
+    "4dfa9c022235930610bc60f9b5405ca57919101b6d2910c593ba8a72f5d7a5e4",
+    "Also, {ins:57} is going to\nthe same {ins:59} department at {ins:58}\nthat I'm attending.\nWe're already making plans together\nfor our college life.\nShe's become so much brighter,\nand she smiles a lot now.\nFrom here on, we'll care for each other\nas we go through life. Together…\nYes, just as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    245484508,
+    "cf6d8ba36e8acbec9e76d8941eea5e330799c59ea889cad6e90a3aa71446510a",
+    "Also, {ins:61} is going\nto attend {ins:62}.\nWe'll be at different schools, but since\nwe're both students, we'll meet a lot.\nShe's become so much brighter,\nand she smiles a lot now.\nFrom here on, we'll care for each other\nas we go through life. Together…\nYes, just as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    74978726,
+    "7b7ea150c04f78141f10f54d9a0b19efc4adccc9c67ada29216f66bcbbb3a5e7",
+    "Also, {ins:65} is going\nto attend {ins:66}."
+   ],
+   [
+    254736575,
+    "b6d242bb6d1a634802496a3469de992fb5bfb6f2643c9f755ef7f9c2d0a9c592",
+    "Also, {ins:67} has decided\nto aim to become a model."
+   ],
+   [
+    84087004,
+    "cd595b17076645b94c246edd8bf4c6aca3ed41db29c60fa01e0989f5958dbb37",
+    "Since we chose different paths, we might\nnot have many chances to meet.\nAll the more reason for us to cherish\nthe time we do have together.\nShe's become so much brighter,\nand she smiles a lot now.\nFrom here on, we'll care for each other\nas we go through life. Together…\nYes, just as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    219097804,
+    "0c09bd5cb78fedd816bec7aa92f795845591b252427642eb5d9528fb1e478426",
+    "Also, {ins:39} is going\nto attend a second-rate university."
+   ],
+   [
+    227809715,
+    "b893373a6ee434caf26470efd3a5f4f671f291a7ac8a4c0b3b672113bd32eb88",
+    "Also, {ins:41} has decided\nto study {ins:42} at\na vocational school."
+   ],
+   [
+    130027948,
+    "2e05c6b34cf22b072952b6a4f42b81db81620fb4b661aa85bab9809f8c5b1809",
+    "Also, {ins:44} is going\nto work at a zoo.\nShe's thrilled that she'll get to care\nfor the reptiles she loves so much."
+   ],
+   [
+    187981715,
+    "f4ae9b19abd1bfc2cb4221c8ea88a79fa595babbafa1c682deec94a71b59965a",
+    "Also, {ins:46} got a job\nat a magazine publisher,\naiming to become a writer\nfor a craft magazine."
+   ],
+   [
+    189665921,
+    "8513a6cb7e70330ee46f472c6b5006a78f1a138a1bf2cc3dfb191764e5795eb6",
+    "Also, {ins:47} got a job\nat a major company,\nworking as a receptionist."
+   ],
+   [
+    226317170,
+    "c6e6c2f2262bc62b3a0347460d74dedd9639dd86f3b971c91f995aaf4c44c4b2",
+    "It's lonely that I won't see her for\na while until I return to {ins:48},\nbut I know she'll wait for me.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    165162299,
+    "b4d0221d877c168fd16057c021ff6ffe8276ea89ea5dfc50f086b90cd0c2a1ff",
+    "Also, {ins:51} is going\nto attend a second-rate university."
+   ],
+   [
+    74183212,
+    "c462e7f0bb97013eaf05fc70349dae18aa50fa901e7b98e8def44f2fda8459ff",
+    "Also, {ins:53} has decided\nto study {ins:54} at\na vocational school."
+   ],
+   [
+    109334653,
+    "f54b407bc2be853516b2fea4f9816b2781a8fcc2aa8a811ad1f611fea85c261c",
+    "Also, {ins:56} is going\nto work at a zoo.\nShe's thrilled that she'll get to care\nfor the reptiles she loves so much."
+   ],
+   [
+    34495930,
+    "5af5ba27875ac20e95848b5089825bf4c41d33f9930664993587b1eb5b40193e",
+    "Also, {ins:58} got a job\nat a magazine publisher,\naiming to become a writer\nfor a craft magazine."
+   ],
+   [
+    185220089,
+    "3b4e74109efece99f4d68a1131fad7f9c38f2c12ccac22fe83440e5080127d6a",
+    "Also, {ins:59} got a job\nat a major company,\nworking as a receptionist."
+   ],
+   [
+    130703015,
+    "165533548e5b27772f242d99e5b7d995a4904501a101ca7cc85b1e7ee63f89f8",
+    "I have to study hard so I can get into\nuniversity next year for sure…\nShe's so cute that\nI worry a little,\nbut from now on, the two of us\nwill walk through life together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    16962928,
+    "56fccbac734ea8b42e1b5b496bcf7e5784cf5e6e4c9d6658e2882a8915b450fb",
+    "Oh right, {ins:63} is going\nto attend a second-rate university."
+   ],
+   [
+    218363840,
+    "b99b7bf515bcef90cecdb84d71c403bacb1c48b3423a375c9b1812779932da27",
+    "Oh right, {ins:65} has decided\nto study {ins:66} at\na vocational school."
+   ],
+   [
+    68544003,
+    "f1ef265d458dd21a627cfb42f63a3631f1930f47dc2fd0d99354869d94845554",
+    "Oh right, {ins:68} is going\nto work at a zoo.\nShe's thrilled that she'll get to care\nfor the reptiles she loves so much."
+   ],
+   [
+    53976115,
+    "e1e87c907e43f80374292193821771b6dcad795d27c290b0199dcb066226115d",
+    "Oh right, {ins:70} got a job\nat a magazine publisher,\naiming to become a writer\nfor a craft magazine."
+   ],
+   [
+    3192050,
+    "3a13160cc80d5755554170d79b58b12b8eba95038cc0b7dcacd616a2c8b10d48",
+    "Oh right, {ins:72} got a job\nat a major company,\nworking as a receptionist."
+   ],
+   [
+    36794269,
+    "ad65351d106b93131e8901d628bae8a475bae3727f2cba11e3ac7275fb87b728",
+    "She's so cute that\nI worry a little,\nbut from now on, the two of us\nwill walk through life together forever.\nJust as this school's legend\nwill be passed down forever,\nour love is eternal too…"
+   ],
+   [
+    43360243,
+    "213157cfcd2acf6979d8c38c2ec2af93e29ec8ef28b48f714232191060411f07",
+    "As for {ins:75}, she's going to\nthe same second-tier college\nto study education."
+   ],
+   [
+    219590296,
+    "48535c29d7192c9532363f8d55007bcf744db7b5696477ee195c8ddc2a588ac2",
+    "As for {ins:77}, she's going to\nthe very same\nvocational school."
+   ],
+   [
+    232229520,
+    "c9f0df9ac64ade30f59f00b389697970c015cb8d2852f09dca0a950b644a9cd3",
+    "We're already making plans\nfor our campus life together.\nShe's so cute\nthat I worry a bit,\nbut from now on,\nwe'll walk together forever.\nJust as this school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    584285,
+    "8a8e42eb001a0115f9572b7c13c9b5d325dee591b7084fe1d8cdd0cabf63c3ce",
+    "As for {ins:80}, she's going to\na second-tier college."
+   ],
+   [
+    97706704,
+    "212e714817013214c305346a820a6e8e7a9ad494dd8d162b80f666e557b590ea",
+    "As for {ins:81}, she's going to\na vocational school for {ins:82}\nstarting this spring."
+   ],
+   [
+    197747263,
+    "caabdcf312dbaf15b71ca8816d5f4c56955975528cdd612346549f6b348565f7",
+    "We're at different schools,\nbut we'll have plenty of time to meet.\nShe's so cute\nthat I worry a bit,\nbut from now on,\nwe'll walk together forever.\nJust as this school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    223384821,
+    "a877674b17fca4019b22a2b762f1acdabf9922bbb276ffeef6ec13eaa226930e",
+    "As for {ins:85}, she's going to\na second-tier college."
+   ],
+   [
+    88403832,
+    "8af388da8bf671107efe045c1dd8527d5f9cae22fce0252ca9d0bb89c36e91b4",
+    "As for {ins:87}, she's going to\na vocational school for {ins:88}\nstarting this spring."
+   ],
+   [
+    8141441,
+    "98b40337f798b7caa4b0b79aeefc122c21008864334e4b56d794a4fd773383a9",
+    "As for {ins:90}, she got\na job at the zoo.\nShe's thrilled she gets to\ncare for the reptiles she loves."
+   ],
+   [
+    8974858,
+    "26b6bea418891b950df22ac7b55b17bc05bced7ce4d9a631ef884a679d024a04",
+    "As for {ins:92},\nshe joined a publisher,\naiming to write for\na craft magazine."
+   ],
+   [
+    115458964,
+    "9969aed068de2e785158069bb4f406ac2d8208d5869a6aff0d8628b611c8ccfc",
+    "As for {ins:93}, she joined\na major company\nas a receptionist."
+   ],
+   [
+    142686066,
+    "761fcd4be98275a4d4dc3743b82a7b2406587244c3558db8e2bd7645c5d61cee",
+    "Since our paths differ, we may not\nhave as many chances to meet.\nStill, we should have more time\ntogether than before.\nShe's so cute\nthat I worry a bit,\nbut from now on,\nwe'll walk together forever.\nJust as this school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    198701695,
+    "666e937ca225a79b57d9a95d1a9c213f8600ac7c1f16b659dc3e2baf9d33da0e",
+    "As for {ins:39},\nshe became student council president\nand rules with an iron fist."
+   ],
+   [
+    154678151,
+    "689ba49fa4700bb47e1f55c68ff10cc97e09147360d4ad4a20c624ef4f591aec",
+    "As for {ins:41},\nshe's still the school's famous,\nspoiled cyber-girl."
+   ],
+   [
+    211523730,
+    "db222a6a1ee4763af28ecfd1039a7e7279a45bf61b953089228369aadb4a257c",
+    "As for {ins:43},\nshe took up sculpting, filling the\nschool with strange art."
+   ],
+   [
+    140295280,
+    "331188847d5ebb7ef30a728f51f6f90725cac1f42891491502c65d6c2798158a",
+    "As for {ins:45},\nshe got over her weakness at sports,\nmaking her spoiled side even worse."
+   ],
+   [
+    15382798,
+    "b6e2f26f3519f10971758ae7497c3c4149bd2356d467ab4c2b8a8bce381dbcc6",
+    "As for {ins:47},\nshe's learned how the world works,\nmaking her too much for\nordinary people to handle."
+   ],
+   [
+    267359512,
+    "7430bb69bc6b59b325ef422c07a8296693974a3ccab8b0a8753b7a5e762e2d36",
+    "As for {ins:48},\nshe's grown more alluring, wrapping\nevery boy at school around her finger…"
+   ],
+   [
+    33249034,
+    "0c8a307ad1ffe94e343deb1a1c896efdf5849097406dd19a4ac13b6d814ddcd0",
+    "When she graduates next year,\nshe plans to come to\nthe same college as me.\nWith her grades, it'll be easy.\nDealing with the Ijuin family\nwill be tough,\nbut we'll manage.\nAfter all, this school's legend\nhas come true for us.\nJust as this school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    258373697,
+    "0d9d1ad77138781cd4533f05e1fbf59b64f1005cd63d3277656bba00a91670a9",
+    "As for {ins:51},\nshe became student council president\nand rules with an iron fist."
+   ],
+   [
+    228650858,
+    "01fd98faa4e690c11ba96e6d934b070fb0b474b276a8c89bd4f249345a8b418c",
+    "As for {ins:53},\nshe's still the school's famous,\nspoiled cyber-girl."
+   ],
+   [
+    62868312,
+    "e36881375352ac044f3c1f6dc2f4bcebe65e817f9b500754165e4e3be9ffa183",
+    "As for {ins:55},\nshe took up sculpting, filling the\nschool with strange art."
+   ],
+   [
+    127607789,
+    "eba7ae17f2ce504892c7eb0ec9aed498684c270eecb59fa4e8be73f9854d93a8",
+    "As for {ins:57},\nshe got over her weakness at sports,\nmaking her spoiled side even worse."
+   ],
+   [
+    30438636,
+    "01eeb26087d4c547fabaae71324b2858b3f2ae955caf7998fb844fd8e75c759c",
+    "As for {ins:59},\nshe's learned how the world works,\nmaking her too much for\nordinary people to handle."
+   ],
+   [
+    34448566,
+    "02061f27627a4a6c982a8660e9a774204bc41468066f5b1b06383bd3228fbef4",
+    "As for {ins:60},\nshe's grown more alluring, wrapping\nevery boy at school around her finger…"
+   ],
+   [
+    82145975,
+    "514a515150ce54091a3433f619fc444aa95225ece03bc8799c8873176a91035a",
+    "Until I return to Japan,\nI won't be able to see {ins:61}.\nIt's lonely, but we'll keep in touch\nand I'll do my best.\nOnce I'm back, dealing with the Ijuins\nwill be tough,\nbut we'll manage.\nAfter all, this school's legend\nhas come true for us.\nJust as this school's legend\nwill be told forevermore,\nour love, too, is eternal…"
+   ],
+   [
+    76147964,
+    "8cd1e83b6561b7bc709b7de25e61d77962f4fe944d515e12b46137a243aa5daf",
+    "By the way, {ins:64}\nbecame student council president,\nand is ruling with an iron fist."
+   ],
+   [
+    168944864,
+    "9da3eaa1391f505aa423a437040d0568a2a98e696cb8a0fcd4cccfff7ca75f42",
+    "By the way, {ins:66}\nis still the same famous,\nspoiled cyber-girl as ever."
+   ],
+   [
+    224245452,
+    "be5ad16e481c63ff842ee480bdaa7c8392b33411489c87d83c0ca227d6c7880e",
+    "By the way, {ins:68}\ntook up sculpting, and strange art\nis popping up all over school."
+   ],
+   [
+    208358257,
+    "fe7c3bf6449172c9d24e183bd41442293f444103b673896c02d7761776335b00",
+    "By the way, {ins:70}\ngot over her weakness at sports,\nand is even more spoiled now."
+   ],
+   [
+    222755465,
+    "f4a41d0441e54d6897011d66582b2e15196fd805145ca1b07d9f8a1e834213c4",
+    "By the way, {ins:72}\nlearned how the real world works\nand how to get her way, so she's\ntoo much for normal folks to handle."
+   ],
+   [
+    184245116,
+    "2dd598d4b6e3e0fd483d9c13bb5d81ea1d53ad39418ada6f53a2141999d7cc54",
+    "By the way, {ins:73}\nhas grown quite alluring, and has\nevery boy at school wrapped"
+   ],
+   [
+    137755570,
+    "a22f0c5703dba2a749822a45632721d8252d20fee6e1550e152d7100afd11a08",
+    "{ins:74} plans to apply to\nthe same college as me next year.\nWith her grades, she'll be fine.\nI have to study hard too…\nDealing with the Ijuin family\nwill be tough from now on,\nbut I know we can make it work.\nAfter all, our school's legend\nhas come true for us.\nJust as this school's legend\nwill be told forevermore,\nour love, too, will last forever…"
+   ],
+   [
+    147235654,
+    "c6042d7e49a17b751ac2f7e71a805d8a1d07ebe6d7bedce50936d4e029e8c91a",
+    "With so much free time on my hands,\nI can see {ins:76} anytime,\nbut I need to hurry and become\na man worthy of her…"
+   ],
+   [
+    116196545,
+    "021aaa32625da5974e0af4e23483fbcf4da4650c2f69ffdbe9b23685a9fb6d1d",
+    "Oh, right, {ins:78}\nbecame student council president,\nand is ruling with an iron fist."
+   ],
+   [
+    122151494,
+    "843e203265fa46f599fb1c8f903a19e543decd6dfdfb713ae166ae0a889b9131",
+    "Oh, right, {ins:80}\nis still the same famous,\nspoiled cyber-girl as ever."
+   ],
+   [
+    214051166,
+    "8136b875ff0b583bd82cbfef6637628015c15c634b99a8a5dffa0b0da28202a2",
+    "Oh, right, {ins:82}\ntook up sculpting, and strange art\nis popping up all over school."
+   ],
+   [
+    150408285,
+    "33da6b32e93babf9f0c58071f38720043f5d330dfac2fdcbb8fe8a67c9c17e40",
+    "Oh, right, she also\ngot over her weakness at sports,\nand is even more spoiled now."
+   ],
+   [
+    216961721,
+    "320534d30eeffc7a756472bdb2fac9c9604160beb796e642466cb68f4c8e1f85",
+    "Oh, right, {ins:85}\nlearned how the real world works\nand how to get her way, so she's\ntoo much for normal folks to handle."
+   ],
+   [
+    53549804,
+    "f744a0f334aea762ad65d5da171786f62ea69a2ab0c3f7653bef5756e6e5ee44",
+    "Oh, right, she has also\ngrown quite alluring, and has every\nboy at school at her beck and call…"
+   ],
+   [
+    78306404,
+    "89d18a36fe079a48d69d6f9ee46d37fed46f7c1d7c171ccd7bd6f5d0304c9ea4",
+    "Dealing with the Ijuin family\nwill be tough from now on,\nbut I know we can make it work.\nAfter all, our school's legend\nhas come true for us.\nJust as this school's legend\nwill be told forevermore,\nour love, too, will last forever…"
+   ],
+   [
+    256880482,
+    "580fe88e0173d241c93af5b9ca974c4e455524e28b9be2050807fddb50bf10ad",
+    "By the way, {ins:88}\nbecame student council president,\nand is ruling with an iron fist."
+   ],
+   [
+    82320268,
+    "57de558e5443fb3b76562a141b0318cc95e6282db8630b720c10a5503dce1543",
+    "By the way, {ins:90}\nis still the same famous,\nspoiled cyber-girl as ever."
+   ],
+   [
+    146538743,
+    "af70f0974d95a927c449a85d63086b197a5914b8788af0887d903629ae09dae4",
+    "By the way, {ins:92}\ntook up sculpting, and strange art\nis popping up all over school."
+   ],
+   [
+    105590180,
+    "dcd7064b120665e1bb06295c51c8215b372234c36c0abfaeb3609633c07b5925",
+    "By the way, {ins:94}\ngot over her weakness at sports,\nand is even more spoiled now."
+   ],
+   [
+    93907978,
+    "1816cf49d94e008e6b8e681042e8f5d1777cc11eb3c2a3e5b4ec35abbe259e38",
+    "By the way, {ins:96}\nlearned how the real world works\nand how to get her way, so she's\ntoo much for normal folks to handle."
+   ],
+   [
+    129825650,
+    "1a314a77810f0378297ce74aca53a6f2d40792449bb8a2d8624809807ed56245",
+    "By the way, {ins:98}\nhas grown quite alluring, and has every\nboy at school at her beck and call…"
+   ],
+   [
+    228701172,
+    "e03d92c1fcde64c3aa3ee19e93c9e4282e3f50fedb23694e3abbbe3b43735749",
+    "She plans to go on to college\nafter graduating next year,\nand with her grades, she'll be fine.\nDealing with the Ijuin family\nwill be tough from now on,\nbut I know we can make it work.\nAfter all, our school's legend\nhas come true for us.\nJust as this school's legend\nwill be told forevermore,\nour love, too, will last forever…"
+   ],
+   [
+    92053114,
+    "63fdf638e17d016cacbb744834fd7e83d16b3048eec30625bbbd4e72ef1eedd2",
+    "By the way, Maho and\n{ins:38} are aiming\nto become fashion models together.\nShe has a great figure and is\nso outgoing and free-spirited\nthat I worry a little,\nbut we'll walk together forever.\nYes, just as this school's legend\nwill be told forevermore,\nour love, too, will last forever…"
+   ],
+   [
+    167089552,
+    "4bf567c8b0929aedb9ddd4a41ce969721cf87b58806b5ec3dab0adb5f5b3fb86",
+    "By the way, Maho is aiming\nto become a fashion model.\nShe has a great figure and is\nso outgoing and free-spirited\nthat I worry a little,\nbut we'll walk together forever.\nYes, just as this school's legend\nwill be told forevermore,\nour love, too, will last forever…"
+   ],
+   [
+    201553247,
+    "8b18a4dd45e846fd317ba30c8cce3ac3264b16f6abc3b5d6152a715fdc2d9146",
+    "Hard times may come,\nbut with Sumire, I'll be fine.\nHibikino High's legend came true,\nso maybe that'll give us comfort.\nFor now, going forward,\nwe have to work hard\njust to make a living,\nbut we'll hold hands\nand do our best.\nTogether, forever and ever…"
+   ],
+   [
+    172145799,
+    "ac812551f9abc822937d4ec44adae5603d09f5e9967d1114d161867895cd517c",
+    "I can't help feeling Maeka\ntalked me into this,\nbut I figure this is just\nher way of showing love,\nso I'm doing my best to answer it.\nHibikino High's legend\ncame true too, though…\nthat was totally a scam.\nWell, we're always together,\nso let's just say we'll be fine…"
+   ]
+  ]
+ }
+}
